@@ -1,72 +1,79 @@
 {{ define "main" }}
 <section class="home-body">
-  <div class="container academic-card">
-    <section class="home-section biography">
-      <h2>Biography</h2>
-      {{ range .Params.biography }}
-        <p>{{ . }}</p>
-      {{ end }}
-    </section>
-
-    <section class="home-section">
-      <h2>Research Interests</h2>
-      <div class="interest-list">
-        {{ range .Params.research_interests }}
-          <article class="interest-item">
-            <h3>{{ .title }}</h3>
-            <p>{{ delimit .keywords ", " }}</p>
-          </article>
+  <div class="container home-grid">
+    <article class="academic-card home-main">
+      <section class="home-section intro-section">
+        <p class="eyebrow">Academic Homepage</p>
+        <h2>{{ .Params.role }}</h2>
+        {{ range .Params.biography }}
+          <p>{{ . }}</p>
         {{ end }}
-      </div>
-    </section>
+        <div class="academic-actions" aria-label="Primary actions">
+          <a href="{{ "/research/" | relURL }}">Explore Research</a>
+          <a href="{{ "/cv.pdf" | relURL }}">Download CV</a>
+        </div>
+      </section>
 
-    <section class="home-section">
-      <h2>Research Agenda</h2>
-      <p>{{ .Params.summary }}</p>
-      <ul class="plain-list" aria-label="Research directions">
-        {{ range .Params.directions }}<li>{{ . }}</li>{{ end }}
-      </ul>
-    </section>
-
-    <section class="home-section">
-      <h2>Selected Research Projects</h2>
-      {{ $projects := first 2 (where site.RegularPages "Section" "projects") }}
-      <div class="paper-list">
-        {{ range $projects }}
-          <article class="paper-item">
-            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-            <p class="paper-meta">{{ .Params.status }}</p>
-            <p>{{ .Params.summary }}</p>
-            {{ with .Params.methods }}
-              <p class="paper-methods"><strong>Methods:</strong> {{ delimit . ", " }}</p>
-            {{ end }}
-          </article>
-        {{ end }}
-      </div>
-    </section>
-
-    <section class="home-section">
-      <h2>Research Notes</h2>
-      {{ $notes := first 3 (where site.RegularPages "Section" "notes") }}
-      {{ if $notes }}
-        <div class="paper-list">
-          {{ range $notes }}
-            <article class="paper-item">
-              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-              <p class="paper-meta">{{ .Date.Format "January 2, 2006" }}{{ with .Params.category }} - {{ . }}{{ end }}</p>
-              <p>{{ .Params.summary }}</p>
+      <section class="home-section">
+        <h2>Research Interests</h2>
+        <div class="interest-list">
+          {{ range .Params.research_interests }}
+            <article class="interest-item">
+              <h3>{{ .title }}</h3>
+              <p>{{ delimit .keywords ", " }}</p>
             </article>
           {{ end }}
         </div>
-      {{ else }}
-        <p>Research notes will be added as the research portfolio develops.</p>
-      {{ end }}
-    </section>
+      </section>
 
-    <section class="home-section compact-links">
-      <h2>Links</h2>
-      <p><a href="{{ "/cv.pdf" | relURL }}">Download CV PDF</a> - <a href="{{ "/contact/" | relURL }}">Contact</a></p>
-    </section>
+      <section class="home-section">
+        <h2>Research Projects</h2>
+        {{ $projects := first 2 (where site.RegularPages "Section" "projects") }}
+        <div class="paper-list">
+          {{ range $projects }}
+            <article class="paper-item">
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <p class="paper-meta">{{ .Params.status }}</p>
+              <p>{{ .Params.summary }}</p>
+              {{ with .Params.methods }}
+                <p class="paper-methods"><strong>Methods:</strong> {{ delimit . ", " }}</p>
+              {{ end }}
+            </article>
+          {{ end }}
+        </div>
+      </section>
+
+      <section class="home-section">
+        <h2>Research Notes</h2>
+        {{ $notes := first 3 (where site.RegularPages "Section" "notes") }}
+        {{ if $notes }}
+          <div class="paper-list">
+            {{ range $notes }}
+              <article class="paper-item">
+                <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                <p class="paper-meta">{{ .Date.Format "January 2, 2006" }}{{ with .Params.category }} - {{ . }}{{ end }}</p>
+                <p>{{ .Params.summary }}</p>
+              </article>
+            {{ end }}
+          </div>
+        {{ else }}
+          <p>Research notes will be added as the research portfolio develops.</p>
+        {{ end }}
+      </section>
+    </article>
+
+    <aside class="academic-card home-sidebar" aria-label="Academic profile summary">
+      <h2>Bowen Wang</h2>
+      <p>{{ site.Params.role }}</p>
+      <ul class="sidebar-list">
+        {{ range .Params.directions }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      <div class="sidebar-links">
+        <a href="{{ "/about/" | relURL }}">About</a>
+        <a href="{{ "/projects/" | relURL }}">Projects</a>
+        <a href="{{ "/contact/" | relURL }}">Contact</a>
+      </div>
+    </aside>
   </div>
 </section>
 {{ end }}

@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Contact links for Bowen Wang Research Lab."
+description: "Academic contact information for Bowen Wang."
 ---
 
 ## Contact

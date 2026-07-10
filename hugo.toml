@@ -1,4 +1,4 @@
-baseURL = "https://bowenwang.github.io/"
+baseURL = "https://bowenwang2007.github.io/"
 locale = "en-us"
 title = "Bowen Wang Research Lab"
 disableKinds = ["taxonomy", "term"]

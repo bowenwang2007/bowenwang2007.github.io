@@ -1,35 +1,37 @@
 ---
 title: "Research"
-description: "Research agenda in education economics, behavioral economics, and applied econometrics."
+description: "Research agenda in education economics, behavioral economics, applied econometrics, and causal inference."
 ---
 
 ## Research Agenda
 
-My research agenda focuses on how institutions, information, and individual choices shape educational and social outcomes.
+My research agenda focuses on how educational institutions, public policies, information, and individual choices shape human capital development and social mobility.
 
-## Research Areas
+## Education Economics
 
-### Education Economics
+**Research questions:**
 
-I am interested in how education systems, higher education policy, and institutional design affect student choices and social mobility.
+How do educational institutions and policies influence student choices and long-term outcomes?
 
-**Keywords:** Higher Education, Educational Policy, Social Mobility
+How do higher education policies shape educational opportunities and social mobility?
 
-**Future directions:** admission policy, major choice, information design, and the relationship between educational institutions and student outcomes.
+## Behavioral Economics
 
-### Behavioral Economics
+**Research questions:**
 
-I am interested in how information, beliefs, and decision environments affect individual behavior.
+How do information, incentives, and behavioral factors affect individual decisions?
 
-**Keywords:** Decision Making, Information, Behavioral Intervention
+How can institutional design and information environments influence educational choices?
 
-**Future directions:** student decision making, information provision, behavioral interventions, and policy communication.
+## Applied Econometrics
 
-### Applied Econometrics
+**Methods:**
 
-I am interested in empirical strategies that support credible policy evaluation and structured analysis of institutional text.
+- Causal inference
+- Policy evaluation
+- Text analysis
 
-**Keywords:** Causal Inference, Policy Evaluation, Text Analysis
+## Causal Inference
 
-**Future directions:** causal inference designs, policy text databases, reproducible workflows, and transparent empirical documentation.
+I am interested in empirical research designs that support credible interpretation of policy and institutional effects.
 

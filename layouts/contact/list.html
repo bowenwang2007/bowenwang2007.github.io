@@ -1,0 +1,28 @@
+{{ define "main" }}
+<section class="page-shell">
+  <div class="container academic-card">
+    <header class="page-header academic">
+      <p class="eyebrow">Academic Contact</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    </header>
+    <div class="prose intro">
+      {{ .Content }}
+    </div>
+    <div class="contact-list">
+      {{ with site.Params.email }}
+        <p><strong>Email:</strong> {{ . }}</p>
+      {{ end }}
+      {{ with site.Params.github }}
+        <p><strong>GitHub:</strong> <a href="{{ . }}">{{ . }}</a></p>
+      {{ end }}
+      {{ with site.Params.googleScholar }}
+        <p><strong>Google Scholar:</strong> <a href="{{ . }}">{{ . }}</a></p>
+      {{ end }}
+      {{ with site.Params.orcid }}
+        <p><strong>ORCID:</strong> <a href="{{ . }}">{{ . }}</a></p>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

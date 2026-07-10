@@ -1,21 +1,26 @@
 <header class="site-header">
-  {{ if .IsHome }}
-    <div class="profile-band">
-      <div class="container profile-grid">
-        <div class="profile-copy">
-          <h1>{{ .Title }}</h1>
-          <p class="profile-role">{{ .Params.role }}</p>
-          <p class="profile-email">{{ .Params.email }}</p>
-        </div>
-        <div class="avatar" aria-label="Profile avatar">{{ .Params.profile_initials }}</div>
+  <div class="profile-band">
+    <div class="container profile-grid">
+      <div class="profile-copy">
+        {{ if .IsHome }}
+          <h1>{{ site.Params.author }}</h1>
+        {{ else }}
+          <a class="profile-name" href="{{ "/" | relURL }}">{{ site.Params.author }}</a>
+        {{ end }}
+        <p class="profile-role">{{ site.Params.role }}</p>
+        {{ with site.Params.email }}<p class="profile-email">{{ . }}</p>{{ end }}
+      </div>
+      <div class="avatar-wrap">
+        {{ if fileExists "static/images/avatar.jpg" }}
+          <img class="avatar" src="{{ "images/avatar.jpg" | relURL }}" alt="Portrait of {{ site.Params.author }}">
+        {{ else }}
+          <div class="avatar avatar-fallback" aria-label="Profile avatar">BW</div>
+        {{ end }}
       </div>
     </div>
-  {{ end }}
+  </div>
   <div class="nav-band">
     <div class="container header-inner">
-      {{ if not .IsHome }}
-        <a class="site-name" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} home">Bowen Wang</a>
-      {{ end }}
       <nav class="site-nav" aria-label="Primary navigation">
         {{ range site.Menus.main }}
           <a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>

@@ -1,28 +1,31 @@
 ---
 title: "About"
-description: "A concise academic profile for Bowen Wang."
+description: "Biography, research interests, and research philosophy."
 ---
 
-## Personal Profile
+## Biography
 
-Bowen Wang is an undergraduate researcher in economics with interests in the economics of education, behavioral economics, and applied econometrics.
+I am an undergraduate researcher in economics with research interests in education economics, behavioral economics, and applied econometrics.
 
-This website is maintained as a long-term academic space for research projects, working notes, publications, and curriculum vitae materials.
+My research focuses on understanding how educational institutions, public policies, and individual decisions influence human capital accumulation and social mobility.
+
+This website serves as my academic homepage, documenting research projects, working papers, notes, and academic materials.
 
 ## Research Interests
 
-- Education economics and higher education policy
-- Behavioral economics, information, and decision making
-- Applied econometrics, causal inference, policy evaluation, and text analysis
+### Education Economics
 
-## Academic Philosophy
+Higher education policy, educational opportunities, social mobility
 
-My research interests are shaped by questions about how educational institutions, public policies, and individual decisions interact. I value careful empirical design, transparent research workflows, and research questions that remain close to real institutional settings.
+### Behavioral Economics
 
-## Skills
+Decision making, information, behavioral interventions
 
-- Literature review and research note taking
-- Policy text organization and classification
-- Quantitative analysis and reproducible research workflows
-- Markdown-based academic writing and documentation
+### Applied Econometrics
+
+Causal inference, policy evaluation, text analysis
+
+## Research Philosophy
+
+I value careful empirical design, transparent research workflows, and research questions closely connected to real-world institutions.
 
