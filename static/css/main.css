@@ -104,6 +104,15 @@ a.site-name:hover {
   text-decoration: none;
 }
 
+.profile-band .site-name,
+.profile-band h1.site-name,
+.profile-band a.site-name,
+.profile-band a.site-name:visited,
+.profile-band a.site-name:hover {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
 .site-subtitle {
   margin: 18px 0 0;
   color: #ffffff;
@@ -141,6 +150,16 @@ a.profile-link:hover {
   border-radius: 50%;
   object-fit: cover;
   box-shadow: 0 1px 8px rgba(55, 71, 79, 0.2);
+}
+
+.avatar-wrap img,
+.avatar-wrap .avatar {
+  display: block;
+  width: 156px;
+  height: 156px;
+  border-radius: 50% !important;
+  object-fit: cover;
+  overflow: hidden;
 }
 
 .avatar-fallback {
