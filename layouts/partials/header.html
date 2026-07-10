@@ -3,11 +3,12 @@
     <div class="container profile-grid">
       <div class="profile-copy">
         {{ if .IsHome }}
-          <h1>{{ site.Params.author }}</h1>
+          <h1 class="site-name">{{ site.Params.author }}</h1>
         {{ else }}
-          <a class="profile-name" href="{{ "/" | relURL }}">{{ site.Params.author }}</a>
+          <a class="site-name" href="{{ "/" | relURL }}">{{ site.Params.author }}</a>
         {{ end }}
-        <p class="profile-role">{{ site.Params.role }}</p>
+        {{ $siteSubtitle := or site.Params.role site.Home.Params.role site.Params.description "Undergraduate Researcher in Economics" }}
+        <p class="site-subtitle">{{ $siteSubtitle }}</p>
         {{ with site.Params.email }}<p class="profile-email">{{ . }}</p>{{ end }}
       </div>
       <div class="avatar-wrap">
