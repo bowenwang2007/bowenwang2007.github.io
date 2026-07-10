@@ -13,7 +13,7 @@
       </div>
       <div class="avatar-wrap">
         {{ if fileExists "static/images/avatar.jpg" }}
-          <img src="{{ "images/avatar.jpg" | relURL }}" alt="Bowen Wang">
+          <img class="avatar" src="{{ "images/avatar.jpg" | relURL }}" alt="Bowen Wang">
         {{ else }}
           <div class="avatar avatar-fallback" aria-label="Profile avatar">BW</div>
         {{ end }}

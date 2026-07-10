@@ -88,12 +88,19 @@ img {
 .site-name {
   display: block;
   margin: 0;
-  color: #37474f;
+  color: #ffffff;
   font-family: var(--font-serif);
   font-size: 52px;
   font-weight: 500;
   line-height: 1.08;
   letter-spacing: 0;
+  text-decoration: none;
+}
+
+a.site-name,
+a.site-name:visited,
+a.site-name:hover {
+  color: #ffffff;
   text-decoration: none;
 }
 
