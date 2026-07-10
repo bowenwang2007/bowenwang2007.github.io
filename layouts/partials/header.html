@@ -8,29 +8,11 @@
           <a class="profile-name" href="{{ "/" | relURL }}">{{ site.Params.author }}</a>
         {{ end }}
         <p class="profile-role">{{ site.Params.role }}</p>
-        <div class="profile-links" aria-label="Academic contact links">
-          {{ with site.Params.email }}
-            {{ if in . "@" }}
-              <a class="profile-email" href="mailto:{{ . }}">{{ . }}</a>
-            {{ else }}
-              <span class="profile-email">{{ . }}</span>
-            {{ end }}
-          {{ end }}
-          {{ with site.Params.github }}
-            {{ if hasPrefix . "http" }}
-              <a class="profile-link" href="{{ . }}">GitHub</a>
-            {{ else }}
-              <span class="profile-link">{{ . }}</span>
-            {{ end }}
-          {{ end }}
-        </div>
+        {{ with site.Params.email }}<p class="profile-email">{{ . }}</p>{{ end }}
       </div>
       <div class="avatar-wrap">
-        {{ $avatar := "static/images/avatar.jpg" }}
-        {{ $avatarExists := fileExists $avatar }}
-        {{ $avatarStat := cond $avatarExists (os.Stat $avatar) nil }}
-        {{ if and $avatarExists $avatarStat (gt $avatarStat.Size 0) }}
-          <img class="avatar" src="{{ "images/avatar.jpg" | relURL }}" alt="Portrait of {{ site.Params.author }}">
+        {{ if fileExists "static/images/avatar.jpg" }}
+          <img src="{{ "images/avatar.jpg" | relURL }}" alt="Bowen Wang">
         {{ else }}
           <div class="avatar avatar-fallback" aria-label="Profile avatar">BW</div>
         {{ end }}

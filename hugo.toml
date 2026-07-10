@@ -1,16 +1,12 @@
 baseURL = "https://bowenwang2007.github.io/"
 locale = "en-us"
-title = "Bowen Wang Research Lab"
+title = "Bowen Wang"
 disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Bowen Wang"
-  role = "Undergraduate Researcher in Economics"
-  description = "Personal academic website and research portfolio in economics."
-  email = "Email"
-  github = "GitHub"
-  googleScholar = "Google Scholar"
-  orcid = "ORCID"
+  description = "Undergraduate Researcher in Economics"
+  email = "edwinwang2007@gmail.com"
 
 [markup]
   [markup.goldmark]
