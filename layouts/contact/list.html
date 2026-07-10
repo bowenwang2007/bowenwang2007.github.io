@@ -11,16 +11,32 @@
     </div>
     <div class="contact-list">
       {{ with site.Params.email }}
-        <p><strong>Email:</strong> {{ . }}</p>
+        {{ if in . "@" }}
+          <p><strong>Email:</strong> <a href="mailto:{{ . }}">{{ . }}</a></p>
+        {{ else }}
+          <p><strong>Email:</strong> {{ . }}</p>
+        {{ end }}
       {{ end }}
       {{ with site.Params.github }}
-        <p><strong>GitHub:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ if hasPrefix . "http" }}
+          <p><strong>GitHub:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ else }}
+          <p><strong>GitHub:</strong> {{ . }}</p>
+        {{ end }}
       {{ end }}
       {{ with site.Params.googleScholar }}
-        <p><strong>Google Scholar:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ if hasPrefix . "http" }}
+          <p><strong>Google Scholar:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ else }}
+          <p><strong>Google Scholar:</strong> {{ . }}</p>
+        {{ end }}
       {{ end }}
       {{ with site.Params.orcid }}
-        <p><strong>ORCID:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ if hasPrefix . "http" }}
+          <p><strong>ORCID:</strong> <a href="{{ . }}">{{ . }}</a></p>
+        {{ else }}
+          <p><strong>ORCID:</strong> {{ . }}</p>
+        {{ end }}
       {{ end }}
     </div>
   </div>

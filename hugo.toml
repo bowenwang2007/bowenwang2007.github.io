@@ -5,6 +5,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Bowen Wang"
+  role = "Undergraduate Researcher in Economics"
   description = "Personal academic website and research portfolio in economics."
   email = "Email"
   github = "GitHub"

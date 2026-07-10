@@ -3,7 +3,7 @@
   <div class="container narrow">
     <header class="page-header">
       <p class="eyebrow">{{ .Section | title }}</p>
-      <h1>{{ .Title }}</h1>
+      <h1 class="page-title">{{ .Title }}</h1>
       {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
     </header>
     <div class="prose">

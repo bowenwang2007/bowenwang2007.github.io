@@ -107,9 +107,24 @@ img {
   font-size: 1.25rem;
 }
 
-.profile-email {
-  margin: 12px 0 0;
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 12px;
+}
+
+.profile-email,
+.profile-link {
+  color: #ffffff;
   font-weight: 700;
+  text-decoration: none;
+}
+
+a.profile-email:hover,
+a.profile-link:hover {
+  color: var(--color-background);
+  text-decoration: underline;
 }
 
 .avatar-wrap {
@@ -242,6 +257,7 @@ img {
 
 .home-section h2,
 .page-header h1,
+.page-title,
 .prose h2 {
   margin: 0 0 16px;
   color: var(--color-dark);
@@ -386,8 +402,11 @@ img {
   border-bottom: 1px solid var(--color-line);
 }
 
+.page-title,
 .page-header h1 {
-  font-size: 2.15rem;
+  color: #37474f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px;
   line-height: 1.22;
 }
 
@@ -589,6 +608,11 @@ img {
   font-size: 0.94rem;
 }
 
+.footer-links span {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.94rem;
+}
+
 @media (max-width: 920px) {
   .home-grid,
   .project-grid {
@@ -673,8 +697,9 @@ img {
     padding: 28px 22px;
   }
 
+  .page-title,
   .page-header h1 {
-    font-size: 1.78rem;
+    font-size: 42px;
   }
 
   .site-nav {
