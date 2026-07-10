@@ -1,0 +1,33 @@
+{{ define "main" }}
+<section class="page-shell">
+  <div class="container">
+    <header class="page-header">
+      <p class="eyebrow">Markdown Notes</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    </header>
+    <div class="prose intro">
+      {{ .Content }}
+    </div>
+    <div class="category-row" aria-label="Research note categories">
+      {{ range .Params.note_categories }}<span>{{ . }}</span>{{ end }}
+    </div>
+    {{ if .Pages }}
+      <div class="feature-list">
+        {{ range .Pages.ByDate.Reverse }}
+          <article class="feature-item">
+            <div>
+              <p class="status">{{ .Date.Format "January 2, 2006" }}{{ with .Params.category }} - {{ . }}{{ end }}</p>
+              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+            </div>
+            <a class="text-link" href="{{ .RelPermalink }}">Read</a>
+          </article>
+        {{ end }}
+      </div>
+    {{ else }}
+      <p class="empty-state">Research Notes Coming Soon.</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

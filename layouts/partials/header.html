@@ -1,0 +1,26 @@
+<header class="site-header">
+  {{ if .IsHome }}
+    <div class="profile-band">
+      <div class="container profile-grid">
+        <div class="profile-copy">
+          <h1>{{ .Title }}</h1>
+          <p class="profile-role">{{ .Params.role }}</p>
+          <p class="profile-email">{{ .Params.email }}</p>
+        </div>
+        <div class="avatar" aria-label="Profile avatar">{{ .Params.profile_initials }}</div>
+      </div>
+    </div>
+  {{ end }}
+  <div class="nav-band">
+    <div class="container header-inner">
+      {{ if not .IsHome }}
+        <a class="site-name" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} home">Bowen Wang</a>
+      {{ end }}
+      <nav class="site-nav" aria-label="Primary navigation">
+        {{ range site.Menus.main }}
+          <a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{ end }}
+      </nav>
+    </div>
+  </div>
+</header>

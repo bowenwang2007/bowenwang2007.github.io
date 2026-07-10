@@ -1,0 +1,51 @@
+baseURL = "https://bowenwang.github.io/"
+locale = "en-us"
+title = "Bowen Wang Research Lab"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Bowen Wang"
+  description = "Personal academic website and research portfolio in economics."
+  email = "Email"
+  github = "GitHub"
+  googleScholar = "Google Scholar"
+  orcid = "ORCID"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 20
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 30
+  [[menus.main]]
+    name = "Projects"
+    pageRef = "/projects"
+    weight = 40
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 50
+  [[menus.main]]
+    name = "Notes"
+    pageRef = "/notes"
+    weight = 60
+  [[menus.main]]
+    name = "CV"
+    pageRef = "/cv"
+    weight = 70
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 80

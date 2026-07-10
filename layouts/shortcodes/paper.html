@@ -1,0 +1,11 @@
+<article class="paper-entry">
+  <h2>{{ .Get "title" }}</h2>
+  {{ with .Get "abstract" }}<p>{{ . }}</p>{{ end }}
+  {{ with .Get "question" }}<p><strong>Research Question:</strong> {{ . }}</p>{{ end }}
+  {{ with .Get "methodology" }}<p><strong>Methodology:</strong> {{ . }}</p>{{ end }}
+  <p class="paper-actions">
+    {{ with .Get "pdf" }}<a href="{{ . }}">PDF Download</a>{{ end }}
+    {{ with .Get "code" }}<a href="{{ . }}">Code Link</a>{{ end }}
+  </p>
+</article>
+

@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page-shell">
+  <div class="container narrow">
+    <header class="page-header">
+      <p class="eyebrow">Publications</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    </header>
+    <div class="prose">
+      {{ .Content }}
+    </div>
+    <div class="empty-panel">
+      <h2>Working Papers Coming Soon</h2>
+      <p>Future entries can include title, abstract, research question, methodology, PDF download, and code link.</p>
+      <p>PDF files should be stored in <code>static/papers/</code>.</p>
+    </div>
+  </div>
+</section>
+{{ end }}
+

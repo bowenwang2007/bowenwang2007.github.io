@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Research map for Bowen Wang Research Lab</title>
+  <desc id="desc">A minimal academic diagram connecting education policy, institutions, decisions, and outcomes.</desc>
+  <rect width="960" height="540" fill="#F7F5F0"/>
+  <g fill="none" stroke="#D8E2E8" stroke-width="2">
+    <path d="M220 270 C330 165 435 165 540 270 S750 375 830 270"/>
+    <path d="M220 270 C330 375 435 375 540 270 S750 165 830 270"/>
+    <path d="M480 105 L480 435"/>
+    <path d="M120 270 L840 270"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g>
+      <circle cx="160" cy="270" r="58" fill="#D8E2E8" stroke="#6B8BA4" stroke-width="2"/>
+      <text x="160" y="264" fill="#263238" font-size="18" font-weight="700">Policy</text>
+      <text x="160" y="288" fill="#40566B" font-size="13">texts</text>
+    </g>
+    <g>
+      <circle cx="380" cy="155" r="58" fill="#FFFFFF" stroke="#6B8BA4" stroke-width="2"/>
+      <text x="380" y="149" fill="#263238" font-size="18" font-weight="700">Institutions</text>
+      <text x="380" y="173" fill="#40566B" font-size="13">design</text>
+    </g>
+    <g>
+      <circle cx="580" cy="385" r="58" fill="#FFFFFF" stroke="#6B8BA4" stroke-width="2"/>
+      <text x="580" y="379" fill="#263238" font-size="18" font-weight="700">Decisions</text>
+      <text x="580" y="403" fill="#40566B" font-size="13">behavior</text>
+    </g>
+    <g>
+      <circle cx="800" cy="270" r="58" fill="#40566B" stroke="#40566B" stroke-width="2"/>
+      <text x="800" y="264" fill="#FFFFFF" font-size="18" font-weight="700">Outcomes</text>
+      <text x="800" y="288" fill="#D8E2E8" font-size="13">human capital</text>
+    </g>
+  </g>
+</svg>
