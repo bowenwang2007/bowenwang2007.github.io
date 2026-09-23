@@ -1,31 +1,12 @@
 {{ define "main" }}
-<section class="hero container" aria-labelledby="home-title">
-  <div class="hero-copy">
-    <p class="eyebrow">Renmin University of China</p>
-    <h1 id="home-title">Bowen Wang<span class="chinese-name" lang="zh">王博闻</span></h1>
-    <p class="hero-role">Politics, Philosophy &amp; Economics</p>
-    <p class="hero-description">I study how information, institutions, and public policy shape educational choices and individual decisions.</p>
-    <p class="hero-bio">I am an undergraduate in PPE at Renmin University of China, with interests in the economics of education, behavioral economics, and computational social science.</p>
-    <div class="academic-actions"><a class="button" href="{{ "/research/" | relURL }}">Research interests <span aria-hidden="true">↗</span></a><a class="quiet-link" href="{{ "/cv.pdf" | relURL }}">Download CV <span class="file-label">PDF</span></a></div>
-  </div>
-  <figure class="portrait"><img src="{{ "images/avatar.jpg" | relURL }}" alt="Portrait of Bowen Wang" width="800" height="800" fetchpriority="high"><figcaption><span>Undergraduate · 2025 cohort</span><span>Beijing, China</span></figcaption></figure>
-</section>
-<section class="section-row container" aria-labelledby="interests-title">
-  <div class="section-label"><span class="section-number">01 /</span><h2 id="interests-title">Research<br>interests</h2></div>
-  <div class="interest-list">
-    <article class="interest-item"><span class="small-index">01</span><div><h3>Economics of Education</h3><p>Educational choices, access to information, and educational inequality.</p></div></article>
-    <article class="interest-item"><span class="small-index">02</span><div><h3>Behavioral Economics</h3><p>Information, cognition, and the mechanisms behind individual decisions.</p></div></article>
-    <article class="interest-item"><span class="small-index">03</span><div><h3>Computational Social Science</h3><p>Quantitative approaches to institutions, public policy, and social behavior.</p></div></article>
-  </div>
-</section>
-<section class="section-row container" aria-labelledby="work-title">
-  <div class="section-label"><span class="section-number">02 /</span><h2 id="work-title">Selected<br>work</h2><a class="quiet-link" href="{{ "/projects/" | relURL }}">All projects <span aria-hidden="true">↗</span></a></div>
-  <div class="work-list">{{ range (where site.RegularPages "Section" "projects").ByWeight }}
-    <article class="work-item"><p class="paper-meta">{{ .Params.period }} <span aria-hidden="true">/</span> {{ .Params.category }}</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Params.summary }}</p><p class="work-credit">{{ .Params.role }}{{ with .Params.award }} · {{ . }}{{ end }}</p></article>
-  {{ end }}</div>
-</section>
-<section class="section-row container" aria-labelledby="experience-title">
-  <div class="section-label"><span class="section-number">03 /</span><h2 id="experience-title">Experience</h2></div>
-  <div class="experience-list"><article><p class="paper-meta">April — July 2026</p><h3>Youth Researcher · Yousong Lab</h3><p>Contributed to data collection, content design, and evaluation feedback for <em>Yulai Gaokao AI</em>, and to the design of a college-application AI evaluation benchmark.</p><p class="work-credit">Shanghai Shiyu Youqiu Education Technology Co., Ltd.</p></article><article><p class="paper-meta">June 2026 · Huixian, Henan</p><h3>College application guidance</h3><p>Delivered a public-interest talk on college applications to more than 1,000 local students.</p></article></div>
-</section>
+<section class="page-shell home-page"><div class="container reading-paper"><div class="prose home-biography">
+  <p class="greeting">Hi, I’m Bowen Wang <span lang="zh">(王博闻)</span>.</p>
+  <p>I am a PPE undergraduate at the <strong>School of Philosophy, Renmin University of China</strong>. I entered the university in September 2025.</p>
+  <p>My research interests are in the <strong>economics of education</strong>, <strong>behavioral economics</strong>, and <strong>computational social science</strong>. I am particularly interested in how information, institutions, and public policy shape educational choices and individual decisions.</p>
+  <p>My completed research includes a <a href="{{ "/projects/admissions-information-experiment/" | relURL }}">survey experiment on university admissions information</a>, examining how program labels and detailed information relate to perceptions and willingness to apply.</p>
+  <p>From April to July 2026, I worked as a youth researcher at <strong>Yousong Lab</strong>, contributing to the development and evaluation of <em>Yulai Gaokao AI</em>. In June, I delivered a college-application guidance talk to more than 1,000 students in Huixian, Henan.</p>
+  <p>I have also contributed to completed projects on <a href="{{ "/projects/youth-online-deliberation/" | relURL }}">youth participation in online deliberation</a> and <a href="{{ "/projects/youfei-ai-services/" | relURL }}">AI applications in the low-altitude economy</a>.</p>
+  <p>Beyond research, I enjoy reading, traveling, table tennis, and Chinese calligraphy.</p>
+  <div class="home-links"><a href="{{ "/cv.pdf" | relURL }}">CV <span class="file-label">PDF</span></a><a href="{{ site.Params.github }}">GitHub</a><a href="mailto:{{ site.Params.email }}">Email</a></div>
+</div></div></section>
 {{ end }}

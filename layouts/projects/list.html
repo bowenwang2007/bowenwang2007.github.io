@@ -1,4 +1,11 @@
-{{ define "main" }}<section class="page-shell"><div class="container">
-<header class="page-header"><p class="eyebrow">Selected work</p><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></header>
-<div class="project-list">{{ range .Pages.ByWeight }}<article class="project-entry"><div class="project-aside"><p class="paper-meta">{{ .Params.period }}</p><p>{{ .Params.category }}</p></div><div><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{ .Params.summary }}</p><p class="work-credit">{{ .Params.role }}</p>{{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}<a class="quiet-link" href="{{ .RelPermalink }}">Project details <span aria-hidden="true">↗</span></a></div></article>{{ end }}</div>
+{{ define "main" }}
+<section class="page-shell"><div class="container reading-paper">
+<header class="page-header"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></header>
+<ol class="project-list">{{ range .Pages.ByWeight }}<li class="project-entry">
+<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+<p class="paper-meta">{{ .Params.period }} · {{ .Params.role }}</p>
+<p>{{ .Params.summary }}</p>
+{{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
+<a class="project-details" href="{{ .RelPermalink }}">[details]</a>
+</li>{{ end }}</ol>
 </div></section>{{ end }}
