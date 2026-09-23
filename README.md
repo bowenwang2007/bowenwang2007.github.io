@@ -1,33 +1,14 @@
-<<<<<<< HEAD
-# bowenwang.github.io
-=======
-# Bowen Wang Research Lab
+# Bowen Wang — academic website
 
-Personal academic website and research portfolio built with Hugo.
+Personal academic website, built with Hugo and deployed through the existing GitHub Pages workflow.
 
-## Local Development
+## Development
 
-```bash
-hugo server
-```
+Run `hugo server` from the repository root. Build with `hugo --gc --minify`.
+The GitHub Actions workflow uses Hugo 0.164.0.
 
-## Build
+## Content
 
-```bash
-hugo --gc --minify
-```
+Content was updated from the September 2026 CV. Only completed research and competition projects are shown; unfinished legacy projects remain draft-only. The undergraduate degree name is retained as educational background. The public PDF CV is generated from the same selected experience as the web CV.
 
-## Content Structure
-
-- `content/about/`: personal academic profile
-- `content/research/`: research agenda
-- `content/projects/`: research project pages
-- `content/publications/`: working papers and publications
-- `content/notes/`: Markdown research notes
-- `content/cv/`: web CV
-- `content/contact/`: contact links
-- `content/lab/`: reserved future AI research workflow interface
-
-PDF papers belong in `static/papers/`.
-
->>>>>>> f02afd0 (Initial academic website)
+The visual direction follows the recovered EduEcon Radar brief: cool sea-mist gradients, readable type, restrained borders, and generous spacing. Original Radar CSS values were not available; this is a new implementation of that direction.

@@ -1,37 +1,22 @@
 ---
-title: "Research"
-description: "Research agenda in education economics, behavioral economics, applied econometrics, and causal inference."
+title: "Research interests"
+description: "Education, individual decisions, and institutions."
 ---
 
-## Research Agenda
+## Economics of Education
 
-My research agenda focuses on how educational institutions, public policies, information, and individual choices shape human capital development and social mobility.
-
-## Education Economics
-
-**Research questions:**
-
-How do educational institutions and policies influence student choices and long-term outcomes?
-
-How do higher education policies shape educational opportunities and social mobility?
+I am interested in how access to information and institutional arrangements shape educational choices and educational inequality, particularly in higher education admissions.
 
 ## Behavioral Economics
 
-**Research questions:**
+I focus on how people interpret information and form decisions. My completed survey experiment on admissions discourse connects program labels and detailed program information with perceptions and willingness to apply.
 
-How do information, incentives, and behavioral factors affect individual decisions?
+[Read about the admissions information study](/projects/admissions-information-experiment/)
 
-How can institutional design and information environments influence educational choices?
+## Computational Social Science
 
-## Applied Econometrics
+I am interested in using quantitative approaches to study social behavior, public policy, and institutions. My broader interests also include public policy analysis and industry research.
 
-**Methods:**
+## Research experience
 
-- Causal inference
-- Policy evaluation
-- Text analysis
-
-## Causal Inference
-
-I am interested in empirical research designs that support credible interpretation of policy and institutional effects.
-
+My experience includes literature review, survey and experimental design, data processing, empirical analysis, and academic writing.

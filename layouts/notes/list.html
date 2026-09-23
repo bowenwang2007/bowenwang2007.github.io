@@ -2,7 +2,7 @@
 <section class="page-shell">
   <div class="container">
     <header class="page-header">
-      <p class="eyebrow">Markdown Notes</p>
+      <p class="eyebrow">Notebook</p>
       <h1>{{ .Title }}</h1>
       {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
     </header>
@@ -26,7 +26,7 @@
         {{ end }}
       </div>
     {{ else }}
-      <p class="empty-state">Research Notes Coming Soon.</p>
+      <p class="empty-state">No research notes have been posted yet.</p>
     {{ end }}
   </div>
 </section>

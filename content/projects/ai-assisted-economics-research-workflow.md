@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "AI-assisted Economics Research Workflow"
 date: 2026-07-10
 status: "Research Infrastructure Project"

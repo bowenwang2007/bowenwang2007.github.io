@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Chinese University Admission Policy Database"
 date: 2026-07-10
 status: "Ongoing"

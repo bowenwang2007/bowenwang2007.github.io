@@ -1,32 +1,10 @@
 <header class="site-header">
-  <div class="profile-band">
-    <div class="container profile-grid">
-      <div class="profile-copy">
-        {{ if .IsHome }}
-          <h1 class="site-name">{{ site.Params.author }}</h1>
-        {{ else }}
-          <a class="site-name" href="{{ "/" | relURL }}">{{ site.Params.author }}</a>
-        {{ end }}
-        {{ $siteSubtitle := or site.Params.role site.Home.Params.role site.Params.description "Undergraduate Researcher in Economics" }}
-        <p class="site-subtitle">{{ $siteSubtitle }}</p>
-        {{ with site.Params.email }}<p class="profile-email">{{ . }}</p>{{ end }}
-      </div>
-      <div class="avatar-wrap">
-        {{ if fileExists "static/images/avatar.jpg" }}
-          <img class="avatar" src="{{ "images/avatar.jpg" | relURL }}" alt="Bowen Wang">
-        {{ else }}
-          <div class="avatar avatar-fallback" aria-label="Profile avatar">BW</div>
-        {{ end }}
-      </div>
-    </div>
-  </div>
-  <div class="nav-band">
-    <div class="container header-inner">
-      <nav class="site-nav" aria-label="Primary navigation">
-        {{ range site.Menus.main }}
-          <a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>
-        {{ end }}
-      </nav>
-    </div>
+  <div class="container header-inner">
+    <a class="wordmark" href="{{ "/" | relURL }}" aria-label="Bowen Wang — home">BW<span class="wordmark-rule" aria-hidden="true"></span></a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      {{ range site.Menus.main }}
+      <a href="{{ .URL | relURL }}" {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+    </nav>
   </div>
 </header>

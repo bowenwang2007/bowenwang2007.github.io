@@ -1,36 +1,5 @@
-{{ define "main" }}
-<article class="page-shell">
-  <div class="container academic-card">
-    <header class="page-header academic">
-      <p class="eyebrow">{{ .Params.status }}</p>
-      <h1>{{ .Title }}</h1>
-      {{ with .Params.summary }}<p class="lead">{{ . }}</p>{{ end }}
-    </header>
-    <dl class="metadata-grid">
-      <div>
-        <dt>Research Question</dt>
-        <dd>{{ .Params.research_question }}</dd>
-      </div>
-      <div>
-        <dt>Data</dt>
-        <dd>{{ .Params.data }}</dd>
-      </div>
-      <div>
-        <dt>Methods</dt>
-        <dd>
-          <ul class="tag-list compact">
-            {{ range .Params.methods }}<li>{{ . }}</li>{{ end }}
-          </ul>
-        </dd>
-      </div>
-      <div>
-        <dt>Output</dt>
-        <dd>{{ .Params.output }}</dd>
-      </div>
-    </dl>
-    <div class="prose">
-      {{ .Content }}
-    </div>
-  </div>
-</article>
-{{ end }}
+{{ define "main" }}<article class="page-shell"><div class="container narrow">
+<a class="back-link" href="{{ "/projects/" | relURL }}">← All projects</a>
+<header class="page-header"><p class="eyebrow">{{ .Params.category }}</p><h1>{{ .Title }}</h1><p class="lead">{{ .Params.summary }}</p></header>
+<dl class="metadata-grid"><div><dt>Period</dt><dd>{{ .Params.period }}</dd></div><div><dt>Contribution</dt><dd>{{ .Params.role }}</dd></div><div><dt>Status</dt><dd>{{ .Params.status }}</dd></div></dl>
+<div class="prose">{{ .Content }}</div></div></article>{{ end }}

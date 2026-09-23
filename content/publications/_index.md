@@ -1,11 +1,10 @@
 ---
 title: "Publications"
-description: "Working papers and publications."
+description: "Research manuscripts and publication record."
 ---
 
-## Working Papers Coming Soon
+No journal publications are listed at present.
 
-This section is reserved for working papers, publications, code links, and PDF downloads.
+My completed study, **Discourse, Information, and Cognition**, is described in the project portfolio.
 
-No papers are listed yet.
-
+[Read the study overview](/projects/admissions-information-experiment/)

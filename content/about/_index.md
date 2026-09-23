@@ -1,31 +1,22 @@
 ---
 title: "About"
-description: "Biography, research interests, and research philosophy."
+description: "PPE undergraduate at Renmin University of China."
 ---
 
-## Biography
+## A cross-disciplinary perspective
 
-I am an undergraduate researcher in economics with research interests in education economics, behavioral economics, and applied econometrics.
+I am Bowen Wang (王博闻), an undergraduate in Politics, Philosophy and Economics at the School of Philosophy, Renmin University of China. I entered the university in September 2025.
 
-My research focuses on understanding how educational institutions, public policies, and individual decisions influence human capital accumulation and social mobility.
+My interests center on the economics of education, behavioral economics, and computational social science. I am especially interested in information–cognition–behavior mechanisms, educational inequality, and the ways institutions and public policy shape individual decisions.
 
-This website serves as my academic homepage, documenting research projects, working papers, notes, and academic materials.
+## Research and practice
 
-## Research Interests
+My completed work includes a survey experiment on university admissions information, a team project on youth participation in online deliberation, and an entrepreneurship project on AI applications in the low-altitude economy.
 
-### Education Economics
+From April to July 2026, I worked as a youth researcher at Yousong Lab, contributing to a college-application AI product and its evaluation. In June 2026, I delivered a public-interest college-application talk to more than 1,000 students in Huixian, Henan.
 
-Higher education policy, educational opportunities, social mobility
+## Beyond research
 
-### Behavioral Economics
+I enjoy reading, traveling, table tennis, and Chinese calligraphy, in which I hold a Level 10 certificate. I also served on the academic teams of Renmin University's Model United Nations events, independently writing a 15,000-character background document.
 
-Decision making, information, behavioral interventions
-
-### Applied Econometrics
-
-Causal inference, policy evaluation, text analysis
-
-## Research Philosophy
-
-I value careful empirical design, transparent research workflows, and research questions closely connected to real-world institutions.
-
+[View my curriculum vitae](/cv/)

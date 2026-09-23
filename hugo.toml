@@ -2,17 +2,13 @@ baseURL = "https://bowenwang2007.github.io/"
 locale = "en-us"
 title = "Bowen Wang"
 disableKinds = ["taxonomy", "term"]
-
 [params]
   author = "Bowen Wang"
-  description = "Undergraduate Researcher in Economics"
-  email = "edwinwang2007@gmail.com"
-
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
-
+  description = "Bowen Wang · PPE undergraduate at Renmin University of China. Economics of education, behavioral economics, and computational social science."
+  email = "2025200241@ruc.edu.cn"
+  github = "https://github.com/bowenwang2007"
+[markup.goldmark.renderer]
+  unsafe = true
 [menus]
   [[menus.main]]
     name = "Home"

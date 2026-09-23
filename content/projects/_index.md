@@ -1,7 +1,4 @@
 ---
 title: "Projects"
-description: "Research projects and research infrastructure."
+description: "Completed research and applied work."
 ---
-
-This section collects ongoing research projects and research infrastructure work.
-

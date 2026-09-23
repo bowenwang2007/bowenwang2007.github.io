@@ -1,39 +1,6 @@
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div>
-      <p class="footer-title">{{ site.Title }}</p>
-      <p class="footer-note">{{ site.Params.description }}</p>
-    </div>
-    <div class="footer-links" aria-label="Academic links">
-      {{ with site.Params.email }}
-        {{ if in . "@" }}
-          <a href="mailto:{{ . }}">Email</a>
-        {{ else }}
-          <a href="{{ "/contact/" | relURL }}">Email</a>
-        {{ end }}
-      {{ end }}
-      {{ with site.Params.github }}
-        {{ if hasPrefix . "http" }}
-          <a href="{{ . }}">GitHub</a>
-        {{ else }}
-          <span>GitHub</span>
-        {{ end }}
-      {{ end }}
-      {{ with site.Params.googleScholar }}
-        {{ if hasPrefix . "http" }}
-          <a href="{{ . }}">Google Scholar</a>
-        {{ else }}
-          <span>Google Scholar</span>
-        {{ end }}
-      {{ end }}
-      {{ with site.Params.orcid }}
-        {{ if hasPrefix . "http" }}
-          <a href="{{ . }}">ORCID</a>
-        {{ else }}
-          <span>ORCID</span>
-        {{ end }}
-      {{ end }}
-    </div>
+    <div><a class="footer-name" href="{{ "/" | relURL }}">Bowen Wang <span lang="zh">王博闻</span></a><p>Renmin University of China · Beijing</p></div>
+    <div class="footer-links"><a href="mailto:{{ site.Params.email }}">Email</a><a href="{{ site.Params.github }}">GitHub</a><a href="{{ "/cv/" | relURL }}">Curriculum vitae</a></div>
   </div>
 </footer>
-

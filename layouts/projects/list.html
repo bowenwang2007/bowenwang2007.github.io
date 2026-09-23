@@ -1,26 +1,4 @@
-{{ define "main" }}
-<section class="page-shell">
-  <div class="container academic-card">
-    <header class="page-header academic">
-      <p class="eyebrow">Research Projects</p>
-      <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
-    </header>
-    <div class="prose intro">
-      {{ .Content }}
-    </div>
-    <div class="project-grid">
-      {{ range .Pages.ByDate.Reverse }}
-        <article class="project-card">
-          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-          {{ with .Params.status }}<p class="paper-meta">{{ . }}</p>{{ end }}
-          {{ with .Params.research_question }}<p><strong>Research question:</strong> {{ . }}</p>{{ end }}
-          {{ with .Params.methods }}<p class="paper-methods"><strong>Methods:</strong> {{ delimit . ", " }}</p>{{ end }}
-          {{ with .Params.data }}<p><strong>Data:</strong> {{ . }}</p>{{ end }}
-          {{ with .Params.output }}<p><strong>Output:</strong> {{ . }}</p>{{ end }}
-        </article>
-      {{ end }}
-    </div>
-  </div>
-</section>
-{{ end }}
+{{ define "main" }}<section class="page-shell"><div class="container">
+<header class="page-header"><p class="eyebrow">Selected work</p><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></header>
+<div class="project-list">{{ range .Pages.ByWeight }}<article class="project-entry"><div class="project-aside"><p class="paper-meta">{{ .Params.period }}</p><p>{{ .Params.category }}</p></div><div><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{ .Params.summary }}</p><p class="work-credit">{{ .Params.role }}</p>{{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}<a class="quiet-link" href="{{ .RelPermalink }}">Project details <span aria-hidden="true">↗</span></a></div></article>{{ end }}</div>
+</div></section>{{ end }}
