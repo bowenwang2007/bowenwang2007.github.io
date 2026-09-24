@@ -13,7 +13,7 @@ My interests center on the economics of education, behavioral economics, and com
 
 My completed work includes a survey experiment on university admissions information, a team project on youth participation in online deliberation, and an entrepreneurship project on AI applications in the low-altitude economy.
 
-From April to July 2026, I worked as a youth researcher at Yousong Lab, contributing to a college-application AI product and its evaluation. In June 2026, I delivered a public-interest college-application talk to more than 1,000 students in Huixian, Henan.
+From April to July 2026, I worked as a youth researcher at Yu Soong Lab, contributing to a college-application AI product and its evaluation. In June 2026, I delivered a public-interest college-application talk to more than 1,000 students in Huixian, Henan.
 
 ## Beyond research
 

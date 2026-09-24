@@ -24,7 +24,7 @@ A survey experiment on university admissions program information. Responsible fo
 
 ## Experience
 
-### Youth Researcher · Yousong Lab
+### Youth Researcher · Yu Soong Lab
 
 **April – July 2026 · Shanghai Shiyu Youqiu Education Technology Co., Ltd.**
 
