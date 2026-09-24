@@ -6,10 +6,11 @@
   --link: #326789;
   --line: #dde5ec;
   --paper: #fff;
-  --font: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font: "Times New Roman", "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
 }
 * { box-sizing: border-box; }
 html { color: var(--text); background: #f5f7fa; font-family: var(--font); }
+:lang(zh) { font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", serif; }
 body { margin: 0; font-size: 1rem; line-height: 1.8; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: #17496c; }
