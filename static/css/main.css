@@ -36,8 +36,8 @@ h3 { font-size: 1.08rem; }
 .portrait-link { flex: 0 0 150px; }
 .profile-photo { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 4px solid rgba(255,255,255,.7); }
 .nav-band { background: linear-gradient(100deg,#d6e3ee,#e9f1f7 70%,#e1ecf4); border-block: 1px solid rgba(73,110,143,.12); }
-.site-nav { width: min(calc(100% - 48px),1040px); margin: auto; display: flex; flex-wrap: wrap; gap: 0 9px; }
-.site-nav a { position: relative; display: flex; align-items: center; min-height: 57px; padding: 11px 20px; color: #4a6175; text-decoration: none; font-size: .875rem; }
+.site-nav { width: min(calc(100% - 48px),1040px); margin: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 9px; }
+.site-nav a { position: relative; display: flex; align-items: center; min-height: 57px; padding: 11px 20px; color: #4a6175; text-decoration: none; font-size: 1.125rem; }
 .site-nav a:hover { background: rgba(255,255,255,.35); color: #203f59; }
 .site-nav a[aria-current="page"] { color: #203f59; font-weight: 600; }
 .site-nav a[aria-current="page"]::after { content: ""; position: absolute; left: 18px; right: 18px; bottom: 0; height: 3px; background: #608aac; }
@@ -98,7 +98,7 @@ h3 { font-size: 1.08rem; }
   .profile-email { font-size: .875rem; overflow-wrap: anywhere; }
   .portrait-link { flex-basis: 115px; }
   .profile-photo { width: 115px; height: 115px; }
-  .site-nav { width: calc(100% - 22px); gap: 0; }
+  .site-nav { width: calc(100% - 22px); justify-content: center; gap: 0; }
   .site-nav a { padding: 10px 14px; min-height: 48px; }
   .site-nav a[aria-current="page"]::after { left: 13px; right: 13px; }
   .page-shell { padding: 27px 20px 36px; }
