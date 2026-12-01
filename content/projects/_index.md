@@ -1,4 +1,4 @@
 ---
 title: "Projects"
-description: "Completed research and applied work."
+description: "Research software, empirical studies and applied work."
 ---

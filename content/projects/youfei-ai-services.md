@@ -1,11 +1,11 @@
 ---
 title: "Youfei: AI and the Low-altitude Economy"
 date: 2026-06-01
-weight: 3
+weight: 4
 period: "April — June 2026"
 category: "Applied project"
 status: "Completed competition project"
-role: "Second-listed contributor; first among undergraduates"
+role: "Undergraduate team lead"
 award: "First prize"
 summary: "An entrepreneurship project identifying applications and commercial opportunities for AI in the low-altitude economy."
 methods: ["Scenario analysis", "Business planning"]
@@ -19,7 +19,7 @@ The project develops an integrated service concept connecting AI applications wi
 
 ## My contribution
 
-Identified application scenarios and commercial opportunities, and led the team's business plan writing. I was the second-listed contributor and the first-listed undergraduate contributor.
+I led the undergraduate team’s business analysis and business-plan development. We assessed customer segments and revenue models across drone services, supply-chain support, maintenance and training.
 
 ## Award
 

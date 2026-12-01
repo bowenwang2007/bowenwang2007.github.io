@@ -19,4 +19,4 @@ I am interested in using quantitative approaches to study social behavior, publi
 
 ## Research experience
 
-My experience includes literature review, survey and experimental design, data processing, empirical analysis, and academic writing.
+My education policy research includes a review of four decades of higher education reform in China and a decision guide for humanities applicants to the Strong Foundation Programme. I also developed [Literature Radar](/projects/literature-radar/) to organise economics papers and record screening decisions.

@@ -1,60 +1,71 @@
 ---
 title: "Curriculum vitae"
-description: "Education, completed work, and selected experience."
+description: "Education, research, projects and leadership."
 ---
 
-[Download CV (PDF)](/cv.pdf)
+[Download the full CV (PDF)](/cv.pdf)
 
 ## Education
 
 ### Renmin University of China
 
-**September 2025 – present · Beijing, China**  
-Undergraduate in Politics, Philosophy and Economics, School of Philosophy.  
-GPA: **3.62 / 4.00** (September 2026 CV).
+**September 2025 – June 2029 (expected)**  
+Undergraduate in Philosophy, Politics and Economics (PPE), School of Philosophy. GPA **3.62/4.0**.
 
-## Research
+## Education policy research and practice
 
-### Discourse, Information, and Cognition
+### Education Policy Research · Renmin University of China
 
-**February 2026 · First author**  
-A survey experiment on university admissions program information. Responsible for topic development, experimental design, literature review, data processing, empirical analysis, and writing.
+**December 2025 – April 2026 · Independent author and survey project lead**
 
-[Study details](/projects/admissions-information-experiment/)
+- Wrote *Cultivating Talent*, a review of four decades of higher education reform in China, examining university expansion and inequality by family resources and urban–rural background.
+- Compared admissions rules and training pathways in the Strong Foundation Programme and wrote a decision guide for humanities applicants.
+- Led a survey experiment on university admissions information and served as first author of *Discourse, Information and Cognition*. Analysed 2,320 scenario evaluations from 290 respondents using individual fixed effects and ordered logit robustness checks. The project received an Excellent completion rating.
 
-## Experience
+[Admissions study](/projects/admissions-information-experiment/)
 
-### Youth Researcher · Yu Soong Lab
+### Yousong Lab / Yulai Gaokao AI
 
-**April – July 2026 · Shanghai Shiyu Youqiu Education Technology Co., Ltd.**
+**April – July 2026 · Junior researcher (intern), Shanghai Shiyu Youqiu Education Technology Co., Ltd.**
 
-- Contributed to data collection, content design, and evaluation feedback for Yulai Gaokao AI.
-- Contributed to the design of a college-application AI evaluation benchmark.
-- Delivered a college-application guidance talk to more than 1,000 students in Huixian, Henan, in June 2026.
+Updated a policy table of more than 200 rows against official provincial notices. Tested AI-generated admissions guidance and prepared an eight-point product review using parent feedback. Delivered the AI presentation and live product demonstration at an outreach event for approximately 1,000 high-school students in Huixian, Henan.
 
-### Academic Department · RUC Model United Nations Association
+## Research tools
 
-**September 2025 – June 2026**
+### Literature Radar
 
-- Served on the academic teams for RUC's inter-university exchange event and Model United Nations conference.
-- Wrote background materials, assessed academic tests, and supported conference organization.
-- Independently completed a 15,000-character academic background document.
+**2026 · Project creator**
 
-## Selected awards and projects
+Built a local-first workspace for economics literature using Python, Streamlit and SQLite with AI-assisted coding. It tracks journals through Crossref, retrieves abstracts and supports optional Chinese translation and AI-assisted screening. Researchers save their own decisions and notes by field and export reading lists in RIS, CSV or Markdown.
 
-### Youfei: AI and the Low-altitude Economy
+Used an earlier version, EduEcon Radar, to prepare education-economics literature digests for a research mentor. In September 2026 it held 199 unique paper records and 198 recorded human screening decisions.
 
-**April – June 2026 · First prize, 17th “JD Cup” Student Innovation and Entrepreneurship Competition, main track**  
-Second-listed contributor; first among undergraduates. Identified AI application scenarios and business opportunities, and led business plan writing.
+[Project details and demo](/projects/literature-radar/)
 
-### From Bystanders to Co-builders
+## Commercial and governance projects
 
-**April – June 2026 · Beijing first prize, 2026 Challenge Cup, “Qingli Jiceng” special track**  
-Core team member. Conducted literature review and fieldwork, and wrote the academic component of the project materials on youth participation in online deliberation.
+### Youfei · AI and Low-Altitude Aviation Services
+
+**April – June 2026 · Undergraduate team lead**  
+Led the undergraduate team's commercial analysis and business-plan development. First prize, main track, 17th JD Cup.
+
+[Youfei project](/projects/youfei-ai-services/)
+
+### Youth Participation in Community Governance
+
+**April – June 2026 · Core team member**  
+Combined fieldwork, literature research and case analysis to study a livestream-based community consultation in Beijing's Shuangjing subdistrict. First prize (Beijing), 2026 Challenge Cup, special track.
+
+[Governance project](/projects/youth-online-deliberation/)
+
+## Leadership and communication
+
+- **Then and Now Editorial Section, October 2026.** Coordinated two editors on two essays for the *Future Humanity* research compendium, checked sources and references, and standardised the layout.
+- **RUC Student Outreach Programme, 2025–2026.** As deputy head of the Liaoning team and Dalian coordinator, coordinated outreach across eight schools.
+- **RUC Model United Nations Association, September 2025 – June 2026.** Wrote a Chinese-language conference background paper of approximately 15,000 characters and reviewed delegate assessments.
 
 ## Skills and languages
 
-Literature review, academic writing, survey design, data processing, empirical analysis, and business analysis. Proficient in office software.
+Chinese policy and literature research, survey design, fixed-effects analysis, case analysis and business planning. Microsoft Office and AI-assisted Python/Streamlit research workflows.
 
-English: CET-4 **620 / 710**; CET-6 **578 / 710**.  
-Mandarin: Level 2-A. Chinese calligraphy: Level 10.
+Native Mandarin Chinese (Putonghua Level 2-A). English CET-6 **578/710** and CET-4 **620/710**.

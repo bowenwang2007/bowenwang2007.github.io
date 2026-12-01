@@ -1,11 +1,11 @@
 ---
 title: "Discourse, Information, and Cognition"
 date: 2026-02-01
-weight: 1
+weight: 2
 period: "February 2026"
 category: "Survey experiment"
 status: "Completed study"
-role: "First author"
+role: "Survey project lead and first author"
 summary: "A survey experiment examining how program labels and detailed admissions information relate to perceptions and willingness to apply."
 methods: ["Survey experiment", "Empirical analysis"]
 ---
@@ -18,7 +18,7 @@ How does university admissions discourse transmit information, shape applicants'
 
 ## Approach
 
-The study develops a discourse–information–cognition framework and uses a survey experiment with empirical analysis.
+I analysed 2,320 scenario evaluations from 290 respondents using individual fixed effects, with ordered logit models as a robustness check.
 
 ## Findings
 
@@ -28,4 +28,4 @@ The study reports that particular program labels and detailed program informatio
 
 Topic development, experimental design, literature review, data processing, empirical analysis, and manuscript writing.
 
-This entry describes a completed study; it is not listed as a journal publication.
+The project received an Excellent completion rating.

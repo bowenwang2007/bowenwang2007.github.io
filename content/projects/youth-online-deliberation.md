@@ -1,7 +1,7 @@
 ---
 title: "From Bystanders to Co-builders"
 date: 2026-06-01
-weight: 2
+weight: 3
 period: "April — June 2026"
 category: "Public participation"
 status: "Completed competition project"
@@ -15,11 +15,11 @@ methods: ["Literature review", "Fieldwork"]
 
 ## Project
 
-The project investigates youth participation in online public discussion and develops proposals to improve pathways from observing discussions to participating in them.
+We studied a livestream-based community consultation initiative in Beijing’s Shuangjing subdistrict to understand how young residents participate in local decisions.
 
 ## My contribution
 
-Literature collection and review, fieldwork, and writing the academic component of the project materials.
+I contributed literature research, fieldwork and case analysis, and co-drafted recommendations on outreach, participation channels and feedback.
 
 ## Award
 

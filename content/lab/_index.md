@@ -3,4 +3,4 @@ title: "Lab"
 noindex: true
 ---
 
-Research tools are not currently shared on this website.
+[Literature Radar](/projects/literature-radar/) is my open-source tool for discovering and reviewing economics literature.
