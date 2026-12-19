@@ -1,0 +1,6 @@
+{{- $parts := split .text .phrase -}}
+{{- if eq (len $parts) 2 -}}
+  {{- index $parts 0 -}}<mark>{{ .phrase }}</mark>{{- index $parts 1 -}}
+{{- else -}}
+  {{- .text -}}
+{{- end -}}

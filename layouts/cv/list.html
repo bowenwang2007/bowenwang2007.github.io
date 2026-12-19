@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <article class="wrap page cv-page">
+    <header class="cv-heading">
+      <h1>{{ .Title }}</h1>
+      <a class="button" href="{{ "cv.pdf" | relURL }}" download="Bowen-Wang-CV.pdf">{{ partial "icon.html" "download" }}{{ T "downloadCv" }}</a>
+    </header>
+    <div class="article-grid">
+      <aside class="toc">
+        <p>{{ T "onPage" }}</p>
+        {{ .TableOfContents }}
+      </aside>
+      <div class="prose">{{ .Content }}</div>
+    </div>
+  </article>
+{{ end }}

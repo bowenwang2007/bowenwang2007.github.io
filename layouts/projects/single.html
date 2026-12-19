@@ -1,6 +1,20 @@
 {{ define "main" }}
-<article class="page-shell"><div class="container reading-paper">
-<a class="back-link" href="{{ "/projects/" | relURL }}">← Projects</a>
-<header class="page-header"><h1>{{ .Title }}</h1><p class="lead">{{ .Params.summary }}</p></header>
-<dl class="metadata-grid"><div><dt>Period</dt><dd>{{ .Params.period }}</dd></div><div><dt>Contribution</dt><dd>{{ .Params.role }}</dd></div><div><dt>Status</dt><dd>{{ .Params.status }}</dd></div></dl>
-<div class="prose">{{ .Content }}</div></div></article>{{ end }}
+  {{ if eq .Params.layoutKind "radar" }}
+    {{ partial "radar.html" . }}
+  {{ else }}
+    <article class="wrap page reading">
+      <header class="page-heading">
+        <a class="crumb" href="{{ "projects/" | relLangURL }}">{{ T "projects" }}</a>
+        <h1>{{ .Title }}</h1>
+        <p>{{ .Params.summary }}</p>
+      </header>
+      <dl class="metadata">
+        <div><dt>{{ T "period" }}</dt><dd>{{ .Params.period }}</dd></div>
+        <div><dt>{{ T "contribution" }}</dt><dd>{{ .Params.role }}</dd></div>
+        <div><dt>{{ T "status" }}</dt><dd>{{ .Params.status }}</dd></div>
+      </dl>
+      <div class="prose">{{ .Content }}</div>
+      <a class="text-link return" href="{{ "projects/" | relLangURL }}">{{ T "previousPage" }}</a>
+    </article>
+  {{ end }}
+{{ end }}

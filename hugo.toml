@@ -1,44 +1,57 @@
 baseURL = "https://bowenwang2007.github.io/"
-locale = "en-us"
+defaultContentLanguage = "en"
 title = "Bowen Wang"
 disableKinds = ["taxonomy", "term"]
+
+[languages.en]
+  weight = 1
+  locale = "en-US"
+  label = "English"
+
+[languages.zh]
+  weight = 2
+  locale = "zh-CN"
+  label = "中文"
+  title = "王博闻"
+
 [params]
   author = "Bowen Wang"
-  description = "Bowen Wang · PPE undergraduate at Renmin University of China. Economics of education, behavioral economics, and computational social science."
   email = "2025200241@ruc.edu.cn"
   github = "https://github.com/bowenwang2007"
+  radarRepo = "https://github.com/bowenwang2007/literature-radar"
+  radarDemo = "https://literature-radar.streamlit.app/"
+  radarReport = "/papers/literature-radar.pdf"
+  radarVersion = "1.1.0"
+
 [markup.goldmark.renderer]
   unsafe = true
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+  ordered = false
+
 [menus]
   [[menus.main]]
-    name = "Home"
+    identifier = "home"
     pageRef = "/"
     weight = 10
   [[menus.main]]
-    name = "About"
-    pageRef = "/about"
+    identifier = "research"
+    pageRef = "/research"
     weight = 20
   [[menus.main]]
-    name = "Research"
-    pageRef = "/research"
+    identifier = "projects"
+    pageRef = "/projects"
     weight = 30
   [[menus.main]]
-    name = "Projects"
-    pageRef = "/projects"
+    identifier = "about"
+    pageRef = "/about"
     weight = 40
   [[menus.main]]
-    name = "Publications"
-    pageRef = "/publications"
+    identifier = "cv"
+    pageRef = "/cv"
     weight = 50
   [[menus.main]]
-    name = "Notes"
-    pageRef = "/notes"
-    weight = 60
-  [[menus.main]]
-    name = "CV"
-    pageRef = "/cv"
-    weight = 70
-  [[menus.main]]
-    name = "Contact"
+    identifier = "contact"
     pageRef = "/contact"
-    weight = 80
+    weight = 60

@@ -1,1 +1,23 @@
-{{ define "main" }}<section class="page-shell"><div class="container reading-paper"><header class="page-header"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></header><div class="prose">{{ .Content }}</div><dl class="contact-list"><div><dt>Email</dt><dd><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></dd></div><div><dt>GitHub</dt><dd><a href="{{ site.Params.github }}">bowenwang2007</a></dd></div></dl></div></section>{{ end }}
+{{ define "main" }}
+  <section class="wrap page reading">
+    <header class="page-heading">
+      <h1>{{ .Title }}</h1>
+      <p>{{ .Description }}</p>
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    <dl class="contact-list">
+      <div>
+        <dt>{{ partial "icon.html" "mail" }}{{ T "email" }}</dt>
+        <dd>
+          <a href="mailto:{{ site.Params.email }}" id="email-address">{{ site.Params.email }}</a>
+          <button aria-label="{{ T "copy" }}" title="{{ T "copy" }}" data-copy="{{ site.Params.email }}" data-success="{{ T "copied" }}" data-fallback="{{ T "selectEmail" }}" hidden>{{ partial "icon.html" "copy" }}</button>
+          <span id="copy-feedback" role="status"></span>
+        </dd>
+      </div>
+      <div>
+        <dt>{{ partial "icon.html" "github" }}GitHub</dt>
+        <dd><a href="{{ site.Params.github }}">bowenwang2007</a></dd>
+      </div>
+    </dl>
+  </section>
+{{ end }}

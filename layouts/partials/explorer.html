@@ -1,0 +1,91 @@
+{{ $zh := eq site.Language.Lang "zh" }}
+{{ $papers := hugo.Data.samples }}
+<div class="explorer" data-explorer data-save="{{ T "save" }}" data-remove="{{ T "remove" }}" data-saved="{{ T "saved" }}">
+  <div class="explorer-tools" hidden>
+    <div class="explorer-bar">
+      <span class="try-topic">{{ partial "icon.html" "radar" }}{{ T "topics" }}</span>
+      <button class="shelf-button" data-shelf>{{ partial "icon.html" "books" }}{{ T "shelf" }} <span data-count>0</span></button>
+    </div>
+    <div class="topics" role="group" aria-label="{{ T "topics" }}">
+      {{ range $i, $record := $papers }}
+        <button data-topic="{{ .id }}" aria-controls="paper-{{ .id }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ if $zh }}{{ .topic.zh }}{{ else }}{{ .topic.en }}{{ end }}</button>
+      {{ end }}
+    </div>
+  </div>
+  <div class="results" aria-live="polite" aria-atomic="true">
+    {{ range $papers }}
+      {{ $title := cond $zh .zh .title }}
+      {{ $quote := cond $zh .translation .excerpt }}
+      {{ $phrase := cond $zh .topic.word .topic.phrase }}
+      <article id="paper-{{ .id }}" class="paper" data-paper="{{ .id }}">
+        <header>
+          <span class="journal" lang="en">{{ .journal }} <span>·</span> {{ substr .published 0 4 }}</span>
+          <button data-bookmark="{{ .id }}" class="bookmark" aria-label="{{ T "save" }}" aria-pressed="false" title="{{ T "save" }}" hidden>{{ partial "icon.html" "bookmark" }}</button>
+        </header>
+        <h3>
+          <a href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">
+            {{- if eq .topic.type "title" -}}
+              {{ partial "highlight.html" (dict "text" $title "phrase" $phrase) }}
+            {{- else -}}{{ $title }}{{- end -}}
+          </a>
+        </h3>
+        {{ if $quote }}
+          <blockquote>{{ if eq .topic.type "abstract" }}{{ partial "highlight.html" (dict "text" $quote "phrase" $phrase) }}{{ else }}{{ $quote }}{{ end }}</blockquote>
+        {{ else }}
+          <p class="title-only">{{ T "titleOnly" }}</p>
+        {{ end }}
+        <div class="paper-bottom">
+          <span>{{ if eq .topic.type "abstract" }}{{ T "matchedAbstract" }}{{ else }}{{ T "matchedTitle" }}{{ end }}</span>
+          <button class="inline-link" data-open-paper="{{ .id }}" hidden>{{ T "paperDetails" }}</button>
+          <noscript><a href="https://doi.org/{{ .doi }}">DOI {{ .doi }}</a></noscript>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  <dialog class="reader" data-reader aria-labelledby="reader-title">
+    <div class="dialog-header">
+      <h2 id="reader-title">{{ T "paperDetails" }}</h2>
+      <button data-close aria-label="{{ T "close" }}">{{ partial "icon.html" "close" }}</button>
+    </div>
+    {{ range $papers }}
+      <article data-full-paper="{{ .id }}" hidden>
+        <p class="journal" lang="en">{{ .journal }} · {{ substr .published 0 4 }}</p>
+        <h3 lang="en">{{ .title }}</h3>
+        <p class="other-title" lang="zh">{{ .zh }}</p>
+        <p class="authors" lang="en">{{ delimit .authors ", " }}</p>
+        {{ if .excerpt }}
+          <h4>{{ T "abstract" }}</h4>
+          <p lang="en">{{ .excerpt }}</p>
+          <h4>{{ T "translated" }}</h4>
+          <p lang="zh">{{ .translation }}</p>
+        {{ else }}<p>{{ T "titleOnly" }}</p>{{ end }}
+        <a class="doi" href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">DOI {{ .doi }}</a>
+        <div class="actions">
+          <button class="button" data-bookmark="{{ .id }}" aria-pressed="false">{{ partial "icon.html" "bookmark" }}<span>{{ T "save" }}</span></button>
+          <button class="text-link" data-ris="{{ .id }}">{{ T "ris" }}</button>
+        </div>
+      </article>
+    {{ end }}
+  </dialog>
+  <dialog class="reader" data-reading-list aria-labelledby="list-title">
+    <div class="dialog-header">
+      <h2 id="list-title">{{ T "shelf" }}</h2>
+      <button data-close aria-label="{{ T "close" }}">{{ partial "icon.html" "close" }}</button>
+    </div>
+    <p data-empty>{{ T "emptyShelf" }}</p>
+    <div data-saved-papers hidden>
+      <p class="shelf-info">{{ T "shelfInfo" }}</p>
+      <ul>
+        {{ range $papers }}
+          <li data-item="{{ .id }}" hidden>
+            <a href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">{{ if $zh }}{{ .zh }}{{ else }}{{ .title }}{{ end }}</a>
+            <button data-bookmark="{{ .id }}" aria-pressed="true" aria-label="{{ T "remove" }}" title="{{ T "remove" }}">{{ partial "icon.html" "bookmark" }}</button>
+          </li>
+        {{ end }}
+      </ul>
+      <button class="button" data-ris="all">{{ partial "icon.html" "download" }}{{ T "ris" }}</button>
+    </div>
+  </dialog>
+  <span class="visually-hidden" data-feedback role="status"></span>
+  <script type="application/json" data-bibliography>{{ $papers | jsonify | safeJS }}</script>
+</div>

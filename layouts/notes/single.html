@@ -1,1 +1,16 @@
-{{ define "main" }}<article class="page-shell"><div class="container reading-paper"><header class="page-header"><p class="paper-meta">{{ .Date.Format "January 2, 2006" }}</p><h1>{{ .Title }}</h1>{{ with .Params.summary }}<p class="lead">{{ . }}</p>{{ end }}</header><div class="prose">{{ .Content }}{{ with .Params.related_papers }}<h2>Related papers</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}</div></div></article>{{ end }}
+{{ define "main" }}
+  <article class="wrap page reading">
+    <header class="page-heading">
+      <p class="journal">{{ .Date | time.Format ":date_long" }}</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </header>
+    <div class="prose">
+      {{ .Content }}
+      {{ with .Params.related_papers }}
+        <h2>{{ T "related" }}</h2>
+        <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}

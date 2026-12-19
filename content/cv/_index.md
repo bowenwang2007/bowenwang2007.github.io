@@ -3,8 +3,6 @@ title: "Curriculum vitae"
 description: "Education, research, projects and leadership."
 ---
 
-[Download the full CV (PDF)](/cv.pdf)
-
 ## Education
 
 ### Renmin University of China
@@ -36,11 +34,13 @@ Updated a policy table of more than 200 rows against official provincial notices
 
 **2026 · Project creator**
 
-Built a local-first workspace for economics literature using Python, Streamlit and SQLite with AI-assisted coding. It tracks journals through Crossref, retrieves abstracts and supports optional Chinese translation and AI-assisted screening. Researchers save their own decisions and notes by field and export reading lists in RIS, CSV or Markdown.
+Built a local-first literature workspace with Python, Streamlit and SQLite using AI-assisted coding. It covers 88 journals, draws records and abstracts from Crossref and OpenAlex, and offers optional AI translation and screening.
+
+Version 1.1.0 highlights matches in English and Chinese, tracks new arrivals since the last reading session and brings earlier papers back into view as questions change. Researchers keep their own notes and decisions by field and export reading lists in RIS, CSV or Markdown.
 
 Used an earlier version, EduEcon Radar, to prepare education-economics literature digests for a research mentor. In September 2026 it held 199 unique paper records and 198 recorded human screening decisions.
 
-[Project details and demo](/projects/literature-radar/)
+[Project details and demo](/projects/literature-radar/) · [Project report in Chinese (PDF)](/papers/literature-radar.pdf)
 
 ## Commercial and governance projects
 

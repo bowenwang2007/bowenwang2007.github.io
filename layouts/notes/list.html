@@ -1,1 +1,16 @@
-{{ define "main" }}<section class="page-shell"><div class="container reading-paper"><header class="page-header"><h1>{{ .Title }}</h1></header><div class="prose">{{ .Content }}</div>{{ if .Pages }}<ul class="feature-list">{{ range .Pages.ByDate.Reverse }}<li><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p class="paper-meta">{{ .Date.Format "January 2, 2006" }}</p>{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}</li>{{ end }}</ul>{{ else }}<p class="empty-state">No research notes have been posted yet.</p>{{ end }}</div></section>{{ end }}
+{{ define "main" }}
+  <section class="wrap page reading">
+    <header class="page-heading"><h1>{{ .Title }}</h1></header>
+    <div class="prose">
+      {{ .Content }}
+      {{ range .Pages.ByDate.Reverse }}
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p class="journal">{{ .Date | time.Format ":date_long" }}</p>
+        {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+      {{ else }}
+        <p>{{ T "noNotes" }}</p>
+        <a href="{{ site.Params.radarReport }}">{{ T "notePreview" }}</a>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

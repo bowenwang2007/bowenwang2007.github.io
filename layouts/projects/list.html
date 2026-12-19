@@ -1,11 +1,35 @@
 {{ define "main" }}
-<section class="page-shell"><div class="container reading-paper">
-<header class="page-header"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></header>
-<ol class="project-list">{{ range .Pages.ByWeight }}<li class="project-entry">
-<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-<p class="paper-meta">{{ .Params.period }} · {{ .Params.role }}</p>
-<p>{{ .Params.summary }}</p>
-{{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
-<a class="project-details" href="{{ .RelPermalink }}">[details]</a>
-</li>{{ end }}</ol>
-</div></section>{{ end }}
+<div class="wrap page projects-page">
+  <header class="page-heading">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Description }}</p>
+  </header>
+  <div class="filters" role="group" aria-label="{{ T "filterBy" }}" data-filters hidden>
+    {{ range slice "all" "software" "empirical" "applied" }}
+      <button data-filter="{{ . }}" aria-pressed="{{ if eq . "all" }}true{{ else }}false{{ end }}">{{ T . }}</button>
+    {{ end }}
+  </div>
+  <div class="project-list" aria-live="polite">
+    {{ range .Pages.ByWeight }}
+      <article class="project-row" data-category="{{ .Params.group | default "applied" }}">
+        <div class="project-meta">
+          <span>{{ T (.Params.group | default "applied") }}</span>
+          <span>{{ .Params.period }}</span>
+        </div>
+        <div>
+          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if eq .Params.group "software" }} <span class="version">v{{ site.Params.radarVersion }}</span>{{ end }}</h2>
+          <p>{{ .Params.summary }}</p>
+          {{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
+          <div class="row-links">
+            <a class="text-link" href="{{ .RelPermalink }}">{{ T "details" }}</a>
+            {{ if eq .Params.group "software" }}
+              <a class="text-link" href="{{ site.Params.radarDemo }}">{{ T "demo" }}</a>
+              <a class="text-link" href="{{ site.Params.radarReport }}">{{ T "report" }}</a>
+            {{ end }}
+          </div>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

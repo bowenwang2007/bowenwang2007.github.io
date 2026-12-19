@@ -1,1 +1,6 @@
-{{ define "main" }}<section class="page-shell"><div class="container reading-paper"><header class="page-header"><h1>{{ .Title }}</h1></header><div class="prose">{{ .Content }}</div></div></section>{{ end }}
+{{ define "main" }}
+  <section class="wrap page reading">
+    <header class="page-heading"><h1>{{ .Title }}</h1></header>
+    <div class="prose">{{ .Content }}</div>
+  </section>
+{{ end }}

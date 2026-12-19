@@ -1,10 +1,45 @@
 {{ define "main" }}
-<section class="page-shell home-page"><div class="container reading-paper"><div class="prose home-biography">
-  <p class="greeting">Hi, I’m Bowen Wang <span lang="zh">(王博闻)</span>.</p>
-  <p>I study Philosophy, Politics and Economics at the <strong>School of Philosophy, Renmin University of China</strong>. I am interested in how information and public policy shape educational choices, drawing on the economics of education, behavioral economics and computational social science.</p>
-  <p>I led a <a href="{{ "/projects/admissions-information-experiment/" | relURL }}">survey experiment on university admissions information</a>. Using 2,320 scenario evaluations from 290 respondents, I examined how programme labels and the detail applicants receive affect their willingness to apply.</p>
-  <p>I created <a href="{{ "/projects/literature-radar/" | relURL }}">Literature Radar</a>, an open-source tool I use to track economics journals, screen papers and prepare reading digests. You can try its review and export features with four example papers in the <a href="https://literature-radar.streamlit.app/">public demo</a>.</p>
-  <p>At <strong>Yousong Lab</strong>, I checked provincial admissions policies and evaluated AI-generated guidance for <em>Yulai Gaokao AI</em>. My other projects include a <a href="{{ "/projects/youth-online-deliberation/" | relURL }}">case study of youth participation in community governance</a> and a <a href="{{ "/projects/youfei-ai-services/" | relURL }}">business plan for low-altitude aviation services</a>.</p>
-  <div class="home-links"><a href="{{ "/cv.pdf" | relURL }}">CV <span class="file-label">PDF</span></a><a href="{{ site.Params.github }}">GitHub</a><a href="mailto:{{ site.Params.email }}">Email</a></div>
-</div></div></section>
+  {{ $zh := eq site.Language.Lang "zh" }}
+  {{ $art := resources.Get "images/sea-mist.png" }}
+  {{ $wide := $art.Process "webp q90" }}
+  {{ $small := $art.Resize "1320x webp q88" }}
+  <section class="hero" aria-labelledby="intro">
+    <img class="seascape" src="{{ $wide.RelPermalink }}" srcset="{{ $small.RelPermalink }} 1320w, {{ $wide.RelPermalink }} {{ $wide.Width }}w" sizes="(max-width: 700px) 180vw, 100vw" width="{{ $wide.Width }}" height="{{ $wide.Height }}" alt="" fetchpriority="high">
+    <div class="wrap hero-inner">
+      <a href="{{ "about/" | relLangURL }}" class="portrait" aria-label="{{ T "about" }}">
+        <img src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="180" height="180" fetchpriority="high">
+      </a>
+      <div class="identity">
+        <h1 id="intro">{{ site.Title }} <span lang="{{ if $zh }}en{{ else }}zh{{ end }}">{{ if $zh }}Bowen Wang{{ else }}王博闻{{ end }}</span></h1>
+        <p class="role">{{ if $zh }}{{ T "university" }}{{ else }}{{ T "role" }}{{ end }} <span>·</span> {{ if $zh }}{{ T "role" }}{{ else }}{{ T "university" }}{{ end }}</p>
+      </div>
+      <p class="intro">{{ T "bio" }}</p>
+      <div class="profile-links">
+        <a href="mailto:{{ site.Params.email }}">{{ partial "icon.html" "mail" }}{{ T "email" }}</a>
+        <a href="{{ site.Params.github }}">{{ partial "icon.html" "github" }}GitHub</a>
+        <a href="{{ "cv.pdf" | relURL }}">{{ partial "icon.html" "file" }}{{ T "viewCv" }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap spotlight" aria-labelledby="featured">
+    <div class="feature-copy">
+      <p class="eyebrow">{{ T "featured" }}</p>
+      <h2 id="featured" class="tool-title"><a href="{{ "projects/literature-radar/" | relLangURL }}">Literature Radar</a> <span class="version">v{{ site.Params.radarVersion }}</span></h2>
+      <p class="summary">{{ T "radarIntro" }}</p>
+      <div class="actions">
+        <a class="button" href="{{ site.Params.radarDemo }}">{{ partial "icon.html" "play" }}{{ T "demo" }}</a>
+        <a class="text-link" href="{{ "projects/literature-radar/" | relLangURL }}">{{ T "details" }}</a>
+      </div>
+    </div>
+    {{ partial "explorer.html" . }}
+  </section>
+
+  <section class="wrap research-section" aria-labelledby="selected">
+    <header class="section-heading">
+      <h2 id="selected">{{ T "selectedResearch" }}</h2>
+      <a class="text-link" href="{{ "research/" | relLangURL }}">{{ T "allResearch" }}</a>
+    </header>
+    {{ partial "studies.html" . }}
+  </section>
 {{ end }}

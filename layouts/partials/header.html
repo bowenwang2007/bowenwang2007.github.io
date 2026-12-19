@@ -1,13 +1,24 @@
 <header class="site-header">
-  <div class="profile-band"><div class="profile-inner">
-    <div class="profile-copy">
-      {{ if .IsHome }}<h1 class="site-name">BOWEN WANG</h1>{{ else }}<a class="site-name" href="{{ "/" | relURL }}">BOWEN WANG</a>{{ end }}
-      <p class="profile-role">PPE Undergraduate, Renmin University of China</p>
-      <a class="profile-email" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+  <div class="wrap masthead">
+    <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ T "siteTitle" }}">
+      {{ partial "emblem.html" . }}
+      <span lang="en">Bowen Wang</span>
+    </a>
+    <nav class="main-nav" id="primary-nav" aria-label="{{ T "navigation" }}">
+      {{ range site.Menus.main }}
+        {{ $selected := or ($.IsMenuCurrent "main" .) (and (eq $.Section "projects") (eq .Identifier "projects")) }}
+        <a href="{{ .URL }}" {{ if $selected }}aria-current="{{ if $.IsPage }}location{{ else }}page{{ end }}"{{ end }}>{{ T .Identifier }}</a>
+      {{ end }}
+    </nav>
+    <div class="utilities">
+      {{ range .Translations }}
+        <a class="language" href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}" aria-label="{{ .Language.Label }}">
+          {{ partial "icon.html" "globe" }}{{ .Language.Label }}
+        </a>
+      {{ end }}
+      <button class="menu-button" aria-controls="primary-nav" aria-expanded="false" aria-label="{{ T "menu" }}" hidden>
+        {{ partial "icon.html" "menu" }}{{ partial "icon.html" "close" }}
+      </button>
     </div>
-    <a class="portrait-link" href="{{ "/about/" | relURL }}" aria-label="About Bowen Wang"><img class="profile-photo" src="{{ "images/avatar.jpg" | relURL }}" alt="Bowen Wang" width="160" height="160" fetchpriority="high"></a>
-  </div></div>
-  <div class="nav-band"><nav class="site-nav" aria-label="Primary navigation">
-    {{ range site.Menus.main }}<a href="{{ .URL | relURL }}" {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
-  </nav></div>
+  </div>
 </header>

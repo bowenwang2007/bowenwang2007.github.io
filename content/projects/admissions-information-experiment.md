@@ -4,6 +4,7 @@ date: 2026-02-01
 weight: 2
 period: "February 2026"
 category: "Survey experiment"
+group: "empirical"
 status: "Completed study"
 role: "Survey project lead and first author"
 summary: "A survey experiment examining how program labels and detailed admissions information relate to perceptions and willingness to apply."
