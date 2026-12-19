@@ -3,7 +3,7 @@ title: "About"
 description: "PPE undergraduate at Renmin University of China."
 ---
 
-I am Bowen Wang (王博闻), a Philosophy, Politics and Economics undergraduate in the School of Philosophy at Renmin University of China. I entered the university in September 2025 and expect to graduate in June 2029.
+I am <span class="name">Bowen Wang</span> <span class="name" lang="zh">(王博闻)</span>, a Philosophy, Politics and Economics undergraduate in the School of Philosophy at Renmin University of China. I entered the university in September 2025 and expect to graduate in June 2029.
 
 ## Research and practice
 

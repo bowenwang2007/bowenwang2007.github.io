@@ -6,7 +6,7 @@ role: "Project creator"
 group: "software"
 layoutKind: "radar"
 status: "Open-source research software"
-overview: "The new version picks up where you left off. It flags papers added since your last visit, finds older work that matches your question and shows where each match came from."
+overview: "Literature Radar is an open-source tool I developed to follow economics journals. It matches research questions in English or Chinese against titles and abstracts, including papers I read months earlier."
 screens:
   - key: overview
     label: "Today’s radar"
@@ -14,7 +14,7 @@ screens:
   - key: reader
     label: "Reading view"
     alt: "The reading view puts an abstract and translation alongside the reader’s own notes and decision."
-summary: "I built Literature Radar to follow new work across economics journals and find earlier papers that speak to a question I’m asking now."
+summary: "An open-source tool I developed to track 88 journals, review papers in English and Chinese and export reading lists."
 visitor: "The full online demo also lets you write notes and record a decision. It uses a temporary session. Live journal searches and optional AI tools run locally."
 ---
 

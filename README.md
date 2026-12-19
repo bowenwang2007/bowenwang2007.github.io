@@ -13,4 +13,4 @@ English pages live at the root and Chinese pages under `/zh/`. Edit the paired M
 
 The Literature Radar preview uses four public citations in `data/samples.json`. Bookmarks last for the browser tab session. RIS export runs in the browser. The project version, public demo and repository links are in `hugo.toml`.
 
-Hugo generates the responsive sea-mist illustration, CSS and JavaScript from `assets/`. Source Sans 3 and STIX Two Text are served locally with their licenses in `static/fonts/`.
+Hugo compiles CSS and JavaScript from `assets/`. The name at the top of each page follows the active language. Keep the portrait, introduction and research entries on a shared grid. Use typography, spacing and thin rules to group content. Reserve blue for links and interactive controls. The paper reader opens on demand on the home page. Source Sans 3 and STIX Two Text are served locally with their licenses in `static/fonts/`.

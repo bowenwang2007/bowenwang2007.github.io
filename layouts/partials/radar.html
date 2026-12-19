@@ -2,12 +2,13 @@
   <div class="radar-intro">
     <header class="radar-heading">
       <a class="crumb" href="{{ "projects/" | relLangURL }}">{{ T "projects" }}</a>
-      <h1>Literature Radar <span class="version">v{{ site.Params.radarVersion }}</span></h1>
+      <h1 lang="en">Literature Radar</h1>
+      <p class="project-date">v{{ site.Params.radarVersion }}, {{ T "snapshot" }}</p>
       <p>{{ .Params.overview }}</p>
-      <div class="actions">
-        <a class="button" href="{{ site.Params.radarDemo }}">{{ partial "icon.html" "play" }}{{ T "demo" }}</a>
-        <a class="text-link" href="{{ site.Params.radarRepo }}">{{ partial "icon.html" "github" }}{{ T "code" }}</a>
-        <a class="text-link" href="{{ site.Params.radarReport }}">{{ partial "icon.html" "file" }}{{ T "report" }}</a>
+      <div class="links">
+        <a href="{{ site.Params.radarDemo }}">{{ T "demo" }}</a>
+        <a href="{{ site.Params.radarRepo }}">{{ T "code" }}</a>
+        <a href="{{ site.Params.radarReport }}">{{ T "report" }}</a>
       </div>
     </header>
     <div class="product-views" data-gallery>
@@ -20,7 +21,7 @@
         {{ $image := printf "images/radar-%s.jpg" .key | relURL }}
         <a class="product-shot" href="{{ $image }}" data-view="{{ .key }}" aria-label="{{ T "enlarge" }} · {{ .label }}">
           <img src="{{ $image }}" alt="{{ .alt }}" width="1366" height="768">
-          <span>{{ partial "icon.html" "zoom" }}</span>
+          <span class="expand-caption">{{ T "enlarge" }}</span>
         </a>
       {{ end }}
       <dialog class="reader lightbox" aria-label="{{ T "screens" }}">
@@ -43,7 +44,7 @@
     </div>
     {{ partial "explorer.html" . }}
   </section>
-  <div class="article-grid">
+  <div class="article-grid columns">
     <aside class="toc">
       <p>{{ T "onPage" }}</p>
       {{ .TableOfContents }}

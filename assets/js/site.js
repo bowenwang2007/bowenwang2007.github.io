@@ -213,6 +213,15 @@ function enableExplorer(root) {
 }
 document.querySelectorAll('[data-explorer]').forEach(enableExplorer);
 
+for (const trigger of document.querySelectorAll('[data-preview-button]')) {
+  const sample = document.getElementById(trigger.getAttribute('aria-controls'));
+  trigger.addEventListener('click', () => {
+    sample.hidden = !sample.hidden;
+    trigger.setAttribute('aria-expanded', String(!sample.hidden));
+  });
+  trigger.hidden = false;
+}
+
 for (const button of document.querySelectorAll('[data-copy]')) {
   button.hidden = false;
   const message = document.getElementById('copy-feedback');

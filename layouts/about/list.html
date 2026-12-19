@@ -1,9 +1,11 @@
 {{ define "main" }}
-  <article class="wrap page about-page">
+  <article class="wrap page about-page columns">
     <div class="side-profile">
-      <img src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="174" height="174">
-      <a href="mailto:{{ site.Params.email }}">{{ partial "icon.html" "mail" }}{{ T "email" }}</a>
-      <a href="{{ "cv.pdf" | relURL }}">{{ partial "icon.html" "file" }}{{ T "viewCv" }}</a>
+      <img src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="800" height="800">
+      <div class="links">
+        <a href="mailto:{{ site.Params.email }}">{{ T "email" }}</a>
+        <a href="{{ "cv.pdf" | relURL }}">{{ T "viewCv" }}</a>
+      </div>
     </div>
     <div>
       <header class="page-heading"><h1>{{ .Title }}</h1></header>

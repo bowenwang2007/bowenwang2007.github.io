@@ -2,13 +2,16 @@
   {{ range site.Home.Params.studies }}
     <details class="study">
       <summary>
-        <span class="study-type">{{ .kind }}</span>
-        <span class="study-heading"><span class="study-title">{{ .title }}</span><span class="question">{{ .question }}</span></span>
-        {{ partial "icon.html" "chevron" }}
+        <span class="entry-heading">
+          <span class="study-title">{{ .title }}</span>
+          <span class="study-type">{{ .kind }}</span>
+        </span>
+        <span class="question">{{ .question }}</span>
+        <span class="disclosure"><span class="more">{{ T "summary" }}</span><span class="less">{{ T "collapse" }}</span>{{ partial "icon.html" "chevron" }}</span>
       </summary>
       <div class="study-body">
         <p>{{ .answer }}</p>
-        {{ with .link }}<a class="text-link" href="{{ . | relLangURL }}">{{ T "study" }}</a>{{ end }}
+        {{ with .link }}<a class="sub-link" href="{{ . | relLangURL }}">{{ T "study" }}</a>{{ end }}
       </div>
     </details>
   {{ end }}

@@ -2,15 +2,12 @@
   <section class="wrap page reading">
     <header class="page-heading"><h1>{{ .Title }}</h1></header>
     <div class="prose">
-      {{ .Content }}
       {{ range .Pages.ByDate.Reverse }}
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
         <p class="journal">{{ .Date | time.Format ":date_long" }}</p>
         {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
-      {{ else }}
-        <p>{{ T "noNotes" }}</p>
-        <a href="{{ site.Params.radarReport }}">{{ T "notePreview" }}</a>
       {{ end }}
+      {{ .Content }}
     </div>
   </section>
 {{ end }}

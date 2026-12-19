@@ -1,8 +1,12 @@
 ---
-title: "发表情况"
-description: "论文与研究成果。"
+title: "研究论文"
+description: "关于中国高等教育的研究论文与学生学术项目。"
 ---
 
-目前没有列出的期刊发表记录。
+## 话语、信息与认知：基于高校招生专业信息的调查实验研究
 
-已完成的调查实验[《话语、信息与认知》](/zh/projects/admissions-information-experiment/)介绍了研究问题、方法和主要发现。
+<p class="journal">学生研究项目，2026 年 2 月</p>
+
+我担任项目负责人和第一作者。研究分析了 290 名受访者对 2,320 个情境的评价，考察专业名称及专业介绍的详略对报考意愿的影响。
+
+[研究设计与主要发现](/zh/projects/admissions-information-experiment/)

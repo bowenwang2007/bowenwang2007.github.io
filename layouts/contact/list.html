@@ -7,7 +7,7 @@
     <div class="prose">{{ .Content }}</div>
     <dl class="contact-list">
       <div>
-        <dt>{{ partial "icon.html" "mail" }}{{ T "email" }}</dt>
+        <dt>{{ T "email" }}</dt>
         <dd>
           <a href="mailto:{{ site.Params.email }}" id="email-address">{{ site.Params.email }}</a>
           <button aria-label="{{ T "copy" }}" title="{{ T "copy" }}" data-copy="{{ site.Params.email }}" data-success="{{ T "copied" }}" data-fallback="{{ T "selectEmail" }}" hidden>{{ partial "icon.html" "copy" }}</button>
@@ -15,7 +15,7 @@
         </dd>
       </div>
       <div>
-        <dt>{{ partial "icon.html" "github" }}GitHub</dt>
+        <dt>GitHub</dt>
         <dd><a href="{{ site.Params.github }}">bowenwang2007</a></dd>
       </div>
     </dl>

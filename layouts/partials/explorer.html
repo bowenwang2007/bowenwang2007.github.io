@@ -3,8 +3,8 @@
 <div class="explorer" data-explorer data-save="{{ T "save" }}" data-remove="{{ T "remove" }}" data-saved="{{ T "saved" }}">
   <div class="explorer-tools" hidden>
     <div class="explorer-bar">
-      <span class="try-topic">{{ partial "icon.html" "radar" }}{{ T "topics" }}</span>
-      <button class="shelf-button" data-shelf>{{ partial "icon.html" "books" }}{{ T "shelf" }} <span data-count>0</span></button>
+      <span class="try-topic">{{ T "topics" }}</span>
+      <button class="shelf-button" data-shelf>{{ T "shelf" }} (<span data-count>0</span>)</button>
     </div>
     <div class="topics" role="group" aria-label="{{ T "topics" }}">
       {{ range $i, $record := $papers }}
@@ -19,7 +19,7 @@
       {{ $phrase := cond $zh .topic.word .topic.phrase }}
       <article id="paper-{{ .id }}" class="paper" data-paper="{{ .id }}">
         <header>
-          <span class="journal" lang="en">{{ .journal }} <span>·</span> {{ substr .published 0 4 }}</span>
+          <span class="journal" lang="en">{{ .journal }}, {{ substr .published 0 4 }}</span>
           <button data-bookmark="{{ .id }}" class="bookmark" aria-label="{{ T "save" }}" aria-pressed="false" title="{{ T "save" }}" hidden>{{ partial "icon.html" "bookmark" }}</button>
         </header>
         <h3>
@@ -61,7 +61,7 @@
         {{ else }}<p>{{ T "titleOnly" }}</p>{{ end }}
         <a class="doi" href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">DOI {{ .doi }}</a>
         <div class="actions">
-          <button class="button" data-bookmark="{{ .id }}" aria-pressed="false">{{ partial "icon.html" "bookmark" }}<span>{{ T "save" }}</span></button>
+          <button class="text-link" data-bookmark="{{ .id }}" aria-pressed="false">{{ partial "icon.html" "bookmark" }}<span>{{ T "save" }}</span></button>
           <button class="text-link" data-ris="{{ .id }}">{{ T "ris" }}</button>
         </div>
       </article>
@@ -83,7 +83,7 @@
           </li>
         {{ end }}
       </ul>
-      <button class="button" data-ris="all">{{ partial "icon.html" "download" }}{{ T "ris" }}</button>
+      <button class="text-link" data-ris="all">{{ T "ris" }}</button>
     </div>
   </dialog>
   <span class="visually-hidden" data-feedback role="status"></span>

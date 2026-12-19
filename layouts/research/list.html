@@ -1,12 +1,15 @@
 {{ define "main" }}
   <section class="wrap page research-page">
-    <header class="page-heading">
+    <div class="columns">
       <h1>{{ .Title }}</h1>
-      <p>{{ .Description }}</p>
-    </header>
-    <div class="prose">{{ .Content }}</div>
-    <h2 class="research-subheading">{{ T "selectedResearch" }}</h2>
-    {{ partial "studies.html" . }}
-    <a class="text-link return" href="{{ "projects/" | relLangURL }}">{{ T "viewAll" }}</a>
+      <div class="prose">{{ .Content }}</div>
+    </div>
+    <div class="home-section columns">
+      <h2>{{ T "selectedResearch" }}</h2>
+      <div>
+        {{ partial "studies.html" . }}
+        <a class="text-link return" href="{{ "projects/" | relLangURL }}">{{ T "viewAll" }}</a>
+      </div>
+    </div>
   </section>
 {{ end }}
