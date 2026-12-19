@@ -1,6 +1,4 @@
 /* Articles, the project index and CV. */
-.page { padding-top: 45px; }
-.reading { max-width: 748px; }
 .page-heading { margin-bottom: 26px; }
 .page-heading p { margin-top: .72em; }
 .page-heading .crumb, .radar-heading .crumb { display: inline-block; font: 450 var(--small)/1.4 var(--sans); margin-bottom: 14px; }
@@ -16,8 +14,6 @@
 .research-page > .columns:first-child { margin-bottom: 36px; }
 .research-page h1 { font-size: 1.88rem; line-height: 1.15; }
 .return { margin-top: 27px; }
-.side-profile { max-width: 195px; }
-.side-profile .links { gap: 3px 16px; }
 .index-header, .cv-heading, .metadata, .contact-list > div, .contact-list dd, .filters, .topics { display: flex; align-items: baseline; flex-wrap: wrap; }
 .index-header, .cv-heading { justify-content: space-between; gap: 12px; padding-bottom: 23px; }
 .cv-heading { border-bottom: 1px solid var(--rule); margin-bottom: 35px; }
@@ -29,14 +25,14 @@
 .project-row:last-child { padding-bottom: 0; }
 .project-meta { color: var(--ink); font: 500 1.19rem/1.42 var(--sans); }
 .project-meta span { display: block; color: var(--muted); font-size: 1rem; font-weight: 400; margin-top: 4px; }
-.project-row h2 { font-size: 1.5rem; }
+.project-row h2 { font-size: 1.32rem; }
 .project-row .links { margin-top: 7px; }
 .award { margin-top: .55em; font-style: italic; }
 html:lang(zh) .award { font-style: normal; }
 .metadata { gap: 18px 42px; margin-block: 22px 32px; padding-block: 17px; border-block: 1px solid var(--rule); font: 400 var(--small)/1.5 var(--sans); }
 .metadata dt { color: var(--muted); font-size: .95rem; margin-bottom: 3px; }
 .metadata dd { font-weight: 500; }
-.toc { position: sticky; top: 1.5rem; font: 400 1.04rem/1.42 var(--sans); }
+.toc { position: sticky; top: calc(var(--nav-height) + 24px); font: 400 1.04rem/1.42 var(--sans); }
 .toc > p { color: var(--ink); font-weight: 600; }
 .toc ul { margin: 12px 0 0; padding: 0; list-style: none; }
 .toc li + li { margin-top: .7em; }
@@ -45,13 +41,14 @@ html:lang(zh) .award { font-style: normal; }
 .contact-list { margin-top: 30px; }
 .contact-list > div { gap: 6px 32px; padding-block: 16px; border-top: 1px solid var(--light-rule); }
 .contact-list dt { width: 105px; font-weight: 550; }
-.contact-list dd { gap: 8px; }
+.contact-list dd { gap: 8px; max-width: 100%; overflow-wrap: anywhere; }
 .contact-list button { min-width: 32px; min-height: 32px; }
 #copy-feedback { color: var(--muted); font: 400 1rem/1.4 var(--sans); }
 
 /* Literature Radar. The two views are real application screenshots. */
+.radar-page, .cv-page { --width: 1040px; }
 .radar-intro, .tool-demo { display: grid; grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr); gap: 5%; align-items: start; }
-.radar-heading h1 { letter-spacing: -.02em; }
+.radar-heading h1 { font-size: 2rem; }
 .project-date { margin-block: 7px 17px; }
 .radar-heading .links { gap: 4px 20px; }
 .product-views .topics { margin-bottom: 8px; }
@@ -69,7 +66,7 @@ html:lang(zh) .award { font-style: normal; }
 .explorer .topics { border-bottom: 1px solid var(--light-rule); padding-bottom: 5px; }
 .paper { margin-top: 14px; }
 .explorer-tools[hidden] + .results .paper + .paper { border-top: 1px solid var(--rule); padding-top: 12px; }
-.paper h3, .reader h3 { line-height: 1.27; text-wrap: pretty; }
+.paper h3, .reader h3 { line-height: 1.32; font-weight: 600; text-wrap: pretty; }
 .paper h3 a { color: var(--ink); text-decoration: none; }
 .paper h3 a:hover { color: var(--blue); text-decoration: underline; }
 .paper blockquote, .paper .title-only { margin-top: 9px; font-size: 1.08rem; }

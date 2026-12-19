@@ -1,15 +1,11 @@
 {{ define "main" }}
-  <article class="wrap page about-page columns">
-    <div class="side-profile">
-      <img src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="800" height="800">
-      <div class="links">
-        <a href="mailto:{{ site.Params.email }}">{{ T "email" }}</a>
-        <a href="{{ "cv.pdf" | relURL }}">{{ T "viewCv" }}</a>
-      </div>
-    </div>
-    <div>
-      <header class="page-heading"><h1>{{ .Title }}</h1></header>
-      <div class="prose">{{ .Content }}</div>
+  <article class="wrap page reading">
+    <header class="page-heading"><h1>{{ .Title }}</h1></header>
+    <div class="prose">{{ .Content }}</div>
+    <div class="home-links">
+      <a href="{{ "cv.pdf" | relURL }}">{{ T "viewCv" }}</a>
+      <a href="{{ site.Params.github }}">GitHub</a>
+      <a href="mailto:{{ site.Params.email }}">{{ T "email" }}</a>
     </div>
   </article>
 {{ end }}

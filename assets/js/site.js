@@ -1,6 +1,7 @@
 const menuButton = document.querySelector('.menu-button');
 const navigation = document.querySelector('#primary-nav');
-const mobile = window.matchMedia('(max-width: 800px)');
+const mobile = window.matchMedia('(max-width: 850px)');
+const languageLink = document.querySelector('.language');
 
 function toggleMenu(open) {
   menuButton.setAttribute('aria-expanded', String(open));
@@ -22,7 +23,7 @@ document.addEventListener('keydown', event => {
   }
 });
 document.addEventListener('click', event => {
-  if (!menuButton.contains(event.target)) toggleMenu(false);
+  if (!menuButton.contains(event.target) && !navigation.contains(event.target)) toggleMenu(false);
 });
 document.addEventListener('focusin', event => {
   if (!event.target.closest('.masthead')) toggleMenu(false);
@@ -38,6 +39,12 @@ function enableFilters(container) {
     }
     for (const card of cards) {
       card.hidden = current !== 'all' && card.dataset.category !== current;
+    }
+    if (languageLink) {
+      const other = new URL(languageLink.href);
+      if (current === 'all') other.searchParams.delete('type');
+      else other.searchParams.set('type', current);
+      languageLink.href = other;
     }
   }
   for (const button of choices) {
@@ -215,11 +222,28 @@ document.querySelectorAll('[data-explorer]').forEach(enableExplorer);
 
 for (const trigger of document.querySelectorAll('[data-preview-button]')) {
   const sample = document.getElementById(trigger.getAttribute('aria-controls'));
-  trigger.addEventListener('click', () => {
-    sample.hidden = !sample.hidden;
-    trigger.setAttribute('aria-expanded', String(!sample.hidden));
-  });
+  const hash = '#' + sample.id;
+  function setPreview(open) {
+    sample.hidden = !open;
+    trigger.setAttribute('aria-expanded', String(open));
+    if (languageLink) languageLink.hash = open ? hash : '';
+  }
+  function readLocation() {
+    setPreview(location.hash === hash);
+    if (!sample.hidden) trigger.scrollIntoView({ block: 'start' });
+  }
   trigger.hidden = false;
+  readLocation();
+  window.addEventListener('hashchange', readLocation);
+  trigger.addEventListener('click', () => {
+    setPreview(sample.hidden);
+    const url = new URL(location.href);
+    url.hash = sample.hidden ? '' : hash;
+    history.replaceState(null, '', url);
+    if (!sample.hidden && sample.getBoundingClientRect().bottom > window.innerHeight) {
+      trigger.scrollIntoView({ block: 'start' });
+    }
+  });
 }
 
 for (const button of document.querySelectorAll('[data-copy]')) {

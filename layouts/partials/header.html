@@ -1,19 +1,29 @@
-<header class="site-header">
-  <div class="wrap masthead">
-    {{ if .IsHome }}<h1 class="site-name">{{ else }}<div class="site-name">{{ end }}
-      <a href="{{ site.Home.RelPermalink }}" title="{{ T "home" }}">{{ site.Title }}</a>
-    {{ if .IsHome }}</h1>{{ else }}</div>{{ end }}
-    <nav class="main-nav" id="primary-nav" aria-label="{{ T "navigation" }}">
-      {{ range site.Menus.main }}
-        {{ $selected := or ($.IsMenuCurrent "main" .) (and (eq $.Section "projects") (eq .Identifier "projects")) }}
-        <a href="{{ .URL }}"{{ if eq .Identifier "home" }} class="home-link"{{ end }}{{ if $selected }} aria-current="{{ if $.IsPage }}location{{ else }}page{{ end }}"{{ end }}>{{ T .Identifier }}</a>
-      {{ end }}
-    </nav>
-    <div class="utilities">
-      {{ range .Translations }}
-        <a class="language" href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}">{{ .Language.Label }}</a>
-      {{ end }}
-      <button class="menu-button" aria-controls="primary-nav" aria-expanded="false" hidden>{{ T "menu" }}{{ partial "icon.html" "chevron" }}</button>
+<header class="profile-band">
+  <div class="profile-inner">
+    <div class="profile-copy">
+      {{ if .IsHome }}<h1 class="site-name">{{ site.Title }}</h1>{{ else }}<a class="site-name" href="{{ site.Home.RelPermalink }}" title="{{ T "home" }}">{{ site.Title }}</a>{{ end }}
+      <p class="profile-role">{{ if eq site.Language.Lang "zh" }}中国人民大学哲学院<span>PPE 专业本科生</span>{{ else }}PPE Undergraduate,<wbr> <span>Renmin University of China</span>{{ end }}</p>
+      <a class="profile-email" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
     </div>
+    <a class="portrait-link" href="{{ "about/" | relLangURL }}" aria-label="{{ T "about" }}">
+      <img class="profile-photo" src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="150" height="150" fetchpriority="high">
+    </a>
   </div>
 </header>
+<div class="nav-band">
+  <nav class="masthead" aria-label="{{ T "navigation" }}">
+    {{ range first 3 site.Menus.main }}
+      {{ $selected := or ($.IsMenuCurrent "main" .) (and (eq $.Section "projects") (eq .Identifier "projects")) }}
+      <a href="{{ .URL }}"{{ if $selected }} aria-current="{{ if $.IsPage }}location{{ else }}page{{ end }}"{{ end }}>{{ T .Identifier }}</a>
+    {{ end }}
+    <button class="menu-button" aria-controls="primary-nav" aria-expanded="false" hidden>{{ T "menu" }}{{ partial "icon.html" "chevron" }}</button>
+    <div class="main-nav" id="primary-nav">
+      {{ range after 3 site.Menus.main }}
+        <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ T .Identifier }}</a>
+      {{ end }}
+    </div>
+    {{ range .Translations }}
+      <a class="language" href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}">{{ .Language.Label }}</a>
+    {{ end }}
+  </nav>
+</div>

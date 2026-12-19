@@ -1,51 +1,35 @@
 {{ define "main" }}
   {{ $zh := eq site.Language.Lang "zh" }}
   {{ $tool := site.GetPage "/projects/literature-radar" }}
-  <div class="wrap home">
-    <section class="profile columns" aria-label="{{ T "about" }}">
-      <a class="portrait" href="{{ "about/" | relLangURL }}" aria-label="{{ T "about" }}">
-        <img src="{{ "images/avatar.jpg" | relURL }}" alt="{{ site.Title }}" width="800" height="800" fetchpriority="high">
-      </a>
-      <div class="bio">
-        {{ if $zh }}
-          <p>我是<span class="intro-name">王博闻（<span lang="en">Bowen Wang</span>），</span><span class="school"><span class="name">中国人民大学</span>哲学院</span>的本科生，主修<span class="name">哲学</span>、<span class="name">政治学</span>与<span class="name">经济学</span>（PPE）。</p>
-          <p>我研究招生信息如何影响考生的专业选择。在一项<a href="{{ "projects/admissions-information-experiment/" | relLangURL }}">调查实验</a>中，我请 290 名受访者阅读不同版本的专业介绍，并对自己的报考意愿评分。</p>
-        {{ else }}
-          <p>I am <span class="intro-name">Bowen Wang <span lang="zh">(王博闻)</span>, </span>an undergraduate in Philosophy, Politics and Economics at Renmin University of China.</p>
-          <p>I study how information shapes educational choices. In a <a href="{{ "projects/admissions-information-experiment/" | relLangURL }}">survey experiment</a>, I asked 290 participants how likely they were to apply to degree programs described in different ways.</p>
-        {{ end }}
-      </div>
-      <div class="links profile-links">
-        <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
-        <a href="{{ "cv.pdf" | relURL }}">{{ T "viewCv" }}</a>
-        <a href="{{ site.Params.github }}">GitHub</a>
-      </div>
-    </section>
-    <section class="home-section columns" aria-labelledby="software">
-      <h2 id="software">{{ T "researchSoftware" }}</h2>
-      <div class="software-note">
-        <div class="entry-heading">
-          <h3><a href="{{ $tool.RelPermalink }}" lang="en">Literature Radar</a></h3>
-          <span class="edition" lang="en">v{{ site.Params.radarVersion }}</span>
-        </div>
-        <p>{{ T "radarIntro" }}</p>
-        <div class="links">
-          <a href="{{ $tool.RelPermalink }}">{{ T "details" }}</a>
-          <a href="{{ site.Params.radarDemo }}">{{ T "demo" }}</a>
-          <a href="{{ site.Params.radarRepo }}">{{ T "code" }}</a>
-          <button class="disclosure" data-preview-button aria-controls="sample-papers" aria-expanded="false" hidden>{{ T "trySample" }}{{ partial "icon.html" "chevron" }}</button>
-        </div>
-        <div id="sample-papers" class="samples" hidden>
-          {{ partial "explorer.html" . }}
-        </div>
-      </div>
-    </section>
-    <section class="home-section columns" aria-labelledby="selected">
-      <div class="section-label">
-        <h2 id="selected">{{ T "selectedResearch" }}</h2>
-        <a class="sub-link" href="{{ "research/" | relLangURL }}">{{ T "allResearch" }}</a>
-      </div>
-      {{ partial "studies.html" . }}
-    </section>
-  </div>
+  <article class="wrap home-biography">
+    {{ if $zh }}
+      <p class="greeting">你好，我是王博闻（<span lang="en">Bowen Wang</span>）。</p>
+      <p>我就读于<strong>中国人民大学哲学院</strong>，主修哲学、政治学与经济学（PPE）。我对教育经济学、行为经济学和计算社会科学感兴趣，尤其关注信息和公共政策如何影响人们的教育选择。</p>
+      <p>同一个专业，换一种介绍方式，会改变考生的报考意愿吗？在我牵头的<a href="{{ "projects/admissions-information-experiment/" | relLangURL }}">高校招生信息调查实验</a>中，290 名受访者对不同版本的专业介绍作出了 2,320 次评价。</p>
+      <p>我开发了开源工具 <a href="{{ $tool.RelPermalink }}" lang="en">Literature Radar</a>，用它跟踪 88 种经济学期刊。新版（v{{ site.Params.radarVersion }}）会标出上次阅读以来新增的论文，也支持用中文或英文检索读过的文献。</p>
+    {{ else }}
+      <p class="greeting">Hi, I’m Bowen Wang <span lang="zh">(王博闻)</span>.</p>
+      <p>I study Philosophy, Politics and Economics at the <strong>School of Philosophy, Renmin University of China</strong>. I’m interested in how information and public policy shape educational choices. My research draws on the economics of education, behavioral economics and computational social science.</p>
+      <p>Would students be more likely to apply to the same degree program if it were described differently? In a <a href="{{ "projects/admissions-information-experiment/" | relLangURL }}">survey experiment on university admissions</a> that I led, 290 respondents evaluated 2,320 scenarios with different program labels and levels of detail.</p>
+      <p>I built <a href="{{ $tool.RelPermalink }}">Literature Radar</a>, an open-source tool for following research across 88 economics journals. The latest release (v{{ site.Params.radarVersion }}) flags papers added since my last visit and lets me search earlier readings in English or Chinese.</p>
+    {{ end }}
+    <div class="sample-links">
+      <button class="disclosure" data-preview-button aria-controls="sample-papers" aria-expanded="false" hidden>{{ T "trySample" }}{{ partial "icon.html" "chevron" }}</button>
+      <a href="{{ site.Params.radarDemo }}">{{ T "demo" }}</a>
+      <a href="{{ site.Params.radarRepo }}">{{ T "code" }}</a>
+    </div>
+    <div id="sample-papers" class="samples" hidden>
+      {{ partial "explorer.html" . }}
+    </div>
+    {{ if $zh }}
+      <p>我曾在 Yousong Lab 核对各省招生政策，参与评估 Yulai Gaokao AI 的报考建议。我还参与了关于<a href="{{ "projects/youth-online-deliberation/" | relLangURL }}">青年参与社区治理</a>的案例研究，以及<a href="{{ "projects/youfei-ai-services/" | relLangURL }}">低空航空服务</a>商业计划的撰写。</p>
+    {{ else }}
+      <p>At <strong>Yousong Lab</strong>, I checked provincial admissions policies and evaluated the guidance offered by <em>Yulai Gaokao AI</em>. My other projects include a case study of <a href="{{ "projects/youth-online-deliberation/" | relLangURL }}">youth participation in community governance</a> and a business plan for <a href="{{ "projects/youfei-ai-services/" | relLangURL }}">low-altitude aviation services</a>.</p>
+    {{ end }}
+    <div class="home-links">
+      <a href="{{ "cv.pdf" | relURL }}">{{ T "viewCv" }}</a>
+      <a href="{{ site.Params.github }}">GitHub</a>
+      <a href="mailto:{{ site.Params.email }}">{{ T "email" }}</a>
+    </div>
+  </article>
 {{ end }}

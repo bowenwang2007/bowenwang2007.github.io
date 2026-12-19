@@ -1,8 +1,8 @@
-<footer class="site-footer wrap">
+<footer class="site-footer">
+  <div class="footer-inner">
   <span>© {{ now.Year }} {{ site.Title }}</span>
   <nav aria-label="{{ T "moreLinks" }}">
-    <a href="{{ "publications/" | relLangURL }}">{{ T "publications" }}</a>
-    <a href="{{ "notes/" | relLangURL }}">{{ T "notes" }}</a>
-    <a href="{{ "contact/" | relLangURL }}">{{ T "contact" }}</a>
+    <a href="#top">{{ if eq site.Language.Lang "zh" }}回到顶部{{ else }}Back to top{{ end }}</a>
   </nav>
+  </div>
 </footer>

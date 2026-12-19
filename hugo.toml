@@ -48,6 +48,14 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/about"
     weight = 40
   [[menus.main]]
+    identifier = "publications"
+    pageRef = "/publications"
+    weight = 42
+  [[menus.main]]
+    identifier = "notes"
+    pageRef = "/notes"
+    weight = 44
+  [[menus.main]]
     identifier = "cv"
     pageRef = "/cv"
     weight = 50
